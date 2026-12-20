@@ -1,0 +1,24 @@
+baseURL = "https://dates.rcbowen.com/"
+locale = "en-US"
+title = "Dates"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  tagline = "Calendars, holy days, and the odd old rhyme, in Perl"
+  author = "Rich Bowen"
+  github = "https://github.com/rbowen"
+  metacpan = "https://metacpan.org/author/RBOW"
+  repo = "https://github.com/rbowen/dates-site"
+
+[params.art]
+  file = "images/tres-riches-heures-april.jpg"
+  title = "April, from Les Très Riches Heures du duc de Berry"
+  artist = "The Limbourg brothers"
+  date = "between 1412 and 1416"
+  holder = "Musée Condé, Chantilly"
+  license = "Public domain"
+  source = "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_avril.jpg"
+
+[markup.goldmark.renderer]
+  unsafe = false

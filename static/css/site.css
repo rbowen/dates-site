@@ -1,0 +1,156 @@
+/* Colors taken from the Très Riches Heures: lapis blue, gold, vellum. */
+:root {
+  --lapis: #1d3a8a;
+  --lapis-deep: #13275e;
+  --gold: #c99a2e;
+  --vellum: #f7f1e3;
+  --ink: #2a2418;
+  --muted: #6b5f48;
+  --card: #fffdf7;
+  --rule: #e4d9bf;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --vellum: #14161d;
+    --ink: #ece4d0;
+    --muted: #b4a888;
+    --card: #1d2030;
+    --rule: #34384a;
+    --lapis: #8fa8ff;
+    --gold: #e2b84c;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--vellum);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+a { color: var(--lapis); text-decoration-color: var(--gold); text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 2px; }
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  padding: 1rem clamp(1rem, 4vw, 3rem);
+  border-bottom: 3px double var(--gold);
+}
+.brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+.brand span { color: var(--muted); font-weight: 400; font-size: 1rem; }
+.site-header nav { display: flex; gap: 1.25rem; font-family: var(--sans); font-size: 0.95rem; }
+.site-header nav a { text-decoration: none; }
+
+main { max-width: 72rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 3rem); }
+
+/* Front page */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(14rem, 22rem) 1fr;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
+  padding: 2.5rem 0 2rem;
+}
+.hero-art { margin: 0; }
+.hero-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--gold);
+  box-shadow: 0 0 0 6px var(--card), 0 0 0 7px var(--gold), 0 12px 30px rgba(19, 39, 94, 0.25);
+}
+.hero-art figcaption { margin-top: 1rem; font-size: 0.8rem; color: var(--muted); font-family: var(--sans); }
+.hero-text h1 {
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  line-height: 1;
+  margin: 0 0 0.5rem;
+  color: var(--lapis);
+  font-weight: 700;
+}
+.tagline { font-size: 1.35rem; font-style: italic; color: var(--muted); margin: 0 0 1.5rem; }
+
+@media (max-width: 44rem) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-art { max-width: 18rem; margin: 0 auto; }
+}
+
+/* Module cards */
+.modules h2, .page h2 {
+  font-size: 1.6rem;
+  color: var(--lapis);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 0.3rem;
+}
+.cards {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 3rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1rem;
+}
+.card-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  height: 100%;
+  padding: 1.1rem 1.2rem 1.2rem;
+  background: var(--card);
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--rule);
+  border-top: 4px solid var(--lapis);
+  border-radius: 4px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+.card-link:hover, .card-link:focus-visible {
+  transform: translateY(-2px);
+  border-top-color: var(--gold);
+  box-shadow: 0 8px 20px rgba(19, 39, 94, 0.12);
+}
+.card-kind { font-family: var(--sans); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.card-title { font-size: 1.25rem; font-weight: 700; color: var(--lapis); }
+.card-summary { font-size: 1rem; }
+.card-status { margin-top: auto; padding-top: 0.5rem; font-family: var(--sans); font-size: 0.8rem; color: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  .card-link { transition: none; }
+  .card-link:hover { transform: none; }
+}
+
+/* Inner pages */
+.page { max-width: 44rem; padding: 2.5rem 0 3rem; }
+.page h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; margin: 0 0 0.75rem; color: var(--lapis); }
+.kicker { font-family: var(--sans); text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; color: var(--muted); margin: 0; }
+.lede { font-size: 1.3rem; font-style: italic; color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; list-style: none; padding: 0.75rem 0; margin: 1rem 0 2rem; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-family: var(--sans); font-size: 0.95rem; }
+.page blockquote { padding: 1rem 1.25rem; background: var(--card); border-left: 4px solid var(--gold);  margin: 1.5rem 0; }
+.back { margin-top: 3rem; font-family: var(--sans); font-size: 0.95rem; }
+.page .cards { margin-top: 2rem; }
+
+.site-footer {
+  margin-top: 2rem;
+  padding: 1.5rem clamp(1rem, 4vw, 3rem) 2rem;
+  border-top: 3px double var(--gold);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.site-footer p { margin: 0.3rem 0; }

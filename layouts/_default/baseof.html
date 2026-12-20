@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}: {{ site.Params.tagline }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Params.summary }}{{ . }}{{ else }}{{ site.Params.tagline }}{{ end }}{{ end }}">
+  <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ "/" | relURL }}">Dates<span>.rcbowen.com</span></a>
+    <nav>
+      <a href="{{ "modules/" | relURL }}">Modules</a>
+      <a href="{{ "credits/" | relURL }}">Credits</a>
+      <a href="{{ site.Params.repo }}">Source</a>
+    </nav>
+  </header>
+  <main>
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer class="site-footer">
+    <p>
+      Art: <a href="{{ site.Params.art.source }}">{{ site.Params.art.title }}</a>,
+      {{ site.Params.art.artist }}, {{ site.Params.art.date }}. {{ site.Params.art.license }}, via Wikimedia Commons.
+      <a href="{{ "credits/" | relURL }}">Credits</a>.
+    </p>
+    <p>© {{ now.Year }} {{ site.Params.author }}.
+      Modules on <a href="{{ site.Params.metacpan }}">MetaCPAN</a> and <a href="{{ site.Params.github }}">GitHub</a>.</p>
+  </footer>
+</body>
+</html>

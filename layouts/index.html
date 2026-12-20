@@ -1,0 +1,20 @@
+{{ define "main" }}
+<section class="hero">
+  <figure class="hero-art">
+    <a href="{{ site.Params.art.source }}">
+      <img src="{{ site.Params.art.file | relURL }}" alt="{{ site.Params.art.title }}: a blue and gold arch of stars and the zodiac signs Aries and Taurus over a castle, with courtiers in a spring garden" width="749" height="1200">
+    </a>
+    <figcaption>{{ site.Params.art.title }}. {{ site.Params.art.artist }}, {{ site.Params.art.date }}. {{ site.Params.art.license }}.</figcaption>
+  </figure>
+  <div class="hero-text">
+    <h1>{{ site.Title }}</h1>
+    <p class="tagline">{{ site.Params.tagline }}</p>
+    {{ .Content }}
+  </div>
+</section>
+
+<section class="modules">
+  <h2>The modules</h2>
+  {{ partial "module-cards.html" (where site.RegularPages "Section" "modules") }}
+</section>
+{{ end }}

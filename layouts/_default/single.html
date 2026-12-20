@@ -1,0 +1,19 @@
+{{ define "main" }}
+<article class="page">
+  {{ with .Params.calendar }}<p class="kicker">{{ . }}</p>{{ end }}
+  <h1>{{ .Title }}</h1>
+  {{ with .Params.summary }}<p class="lede">{{ . }}</p>{{ end }}
+
+  {{ if or .Params.cpan .Params.github }}
+  <ul class="links">
+    {{ with .Params.cpan }}<li><a href="https://metacpan.org/dist/{{ . }}">Documentation on MetaCPAN</a></li>{{ end }}
+    {{ with .Params.github }}<li><a href="https://github.com/{{ . }}">Source on GitHub</a></li>{{ end }}
+    {{ with .Params.github }}<li><a href="https://github.com/{{ . }}/issues">Bugs and ideas</a></li>{{ end }}
+  </ul>
+  {{ end }}
+
+  {{ .Content }}
+
+  <p class="back"><a href="{{ "/" | relURL }}">← All modules</a></p>
+</article>
+{{ end }}

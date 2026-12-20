@@ -1,0 +1,12 @@
+<ul class="cards">
+  {{ range .ByWeight }}
+  <li class="card">
+    <a class="card-link" href="{{ .RelPermalink }}">
+      <span class="card-kind">{{ .Params.calendar }}</span>
+      <span class="card-title">{{ .Title }}</span>
+      <span class="card-summary">{{ .Params.summary }}</span>
+      {{ with .Params.status }}<span class="card-status">{{ . }}</span>{{ end }}
+    </a>
+  </li>
+  {{ end }}
+</ul>
