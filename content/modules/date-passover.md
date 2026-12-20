@@ -142,5 +142,5 @@ passover 2027
 
 * [DateTime::Calendar::Hebrew](https://metacpan.org/pod/DateTime::Calendar::Hebrew): "Dates in the Hebrew calendar," for the DateTime family.
 * [Date::Hebrew::Simple](https://metacpan.org/pod/Date::Hebrew::Simple): a Hebrew date object.
-* [Date::Easter](/modules/date-easter/): the date of Easter, by the same author.
+* [Date::Easter](/modules/date-easter/): the date of Easter. Also by me.
 * [Date::Passover on MetaCPAN](https://metacpan.org/dist/Date-Passover) and [on GitHub](https://github.com/rbowen/date-passover).
