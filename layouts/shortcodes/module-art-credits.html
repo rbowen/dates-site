@@ -1,0 +1,11 @@
+<ul>
+{{- range (where site.RegularPages "Section" "modules").ByWeight }}
+  {{- $page := . }}
+  {{- with .Params.image }}
+  <li><strong><a href="{{ .source }}">{{ .title }}</a></strong>{{ with .creator }}, {{ . }}{{ end }}{{ with .date }}, {{ . }}{{ end }}.
+    {{ if .license_url }}<a href="{{ .license_url }}">{{ .license }}</a>{{ else }}{{ .license }}{{ end }}.
+    {{ with .changes }}{{ . }}.{{ end }}
+    On the <a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a> page.</li>
+  {{- end }}
+{{- end }}
+</ul>

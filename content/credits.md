@@ -19,6 +19,10 @@ Condé, Chantilly (MS 65).
 
 This picture is a stand-in until the site has art of its own.
 
+## Pictures on the module pages
+
+{{< module-art-credits >}}
+
 ## The modules
 
 The modules are by Rich Bowen, except where a module page says

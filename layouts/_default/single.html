@@ -4,6 +4,20 @@
   <h1>{{ .Title }}</h1>
   {{ with .Params.summary }}<p class="lede">{{ . }}</p>{{ end }}
 
+  {{ with .Params.version }}
+  <p class="release">Latest version <strong>{{ . }}</strong>{{ with $.Params.released }}, released {{ (time .).Format "2 January 2006" }}{{ end }}{{ with $.Params.maintainer }}. Maintained by {{ . }}{{ end }}.</p>
+  {{ end }}
+
+  {{ with .Params.image }}
+  <figure class="module-art">
+    <img src="{{ .file | relURL }}" alt="{{ .alt }}">
+    <figcaption>
+      {{ with .source }}<a href="{{ . }}">{{ end }}{{ .title }}{{ with .source }}</a>{{ end }}{{ with .creator }}, {{ . }}{{ end }}{{ with .date }}, {{ . }}{{ end }}.
+      {{ if .license_url }}<a href="{{ .license_url }}">{{ .license }}</a>{{ else }}{{ .license }}{{ end }}.
+    </figcaption>
+  </figure>
+  {{ end }}
+
   {{ if or .Params.cpan .Params.github }}
   <ul class="links">
     {{ with .Params.cpan }}<li><a href="https://metacpan.org/dist/{{ . }}">Documentation on MetaCPAN</a></li>{{ end }}
