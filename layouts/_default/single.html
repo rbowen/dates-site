@@ -13,7 +13,7 @@
     <img src="{{ .file | relURL }}" alt="{{ .alt }}">
     <figcaption>
       {{ with .source }}<a href="{{ . }}">{{ end }}{{ .title }}{{ with .source }}</a>{{ end }}{{ with .creator }}, {{ . }}{{ end }}{{ with .date }}, {{ . }}{{ end }}.
-      {{ if .license_url }}<a href="{{ .license_url }}">{{ .license }}</a>{{ else }}{{ .license }}{{ end }}.
+      {{ if .license_url }}<a href="{{ .license_url }}">{{ .license }}</a>.{{ else if .license }}{{ .license }}.{{ end }}
     </figcaption>
   </figure>
   {{ end }}

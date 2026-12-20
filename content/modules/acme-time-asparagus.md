@@ -11,12 +11,7 @@ released: 2026-12-17
 image:
   file: "images/modules/acme-time-asparagus.jpg"
   alt: "A white dinner plate used as a wall clock. Twelve small ceramic vegetables sit around the rim where the numbers would be: a tomato at one o'clock, a cabbage at twelve, a pumpkin at six. The hands are a green fork, a green spoon and a red knife."
-  title: "The vegetable clock in the Bowen kitchen"
-  creator: "Rich Bowen"
-  date: "before 2002"
-  license: "Used with permission of the owner (Rich Bowen)"
-  source: "http://web.archive.org/web/20210422020637/https://drbacchus.com/images/clock.jpg"
-  changes: "None"
+  title: "The vegetable clock"
 ---
 
 ## What it is
@@ -169,9 +164,7 @@ Cinnamon Roll past Blueberry Muffin
 
 * The module's own README and POD documentation (`README` and `lib/Acme/Time/Asparagus.pm`, version 1.25). The source for the story of Sarah and the asparagus, the date, the rules and the jokes. It is the author's own account, written in 2002 and since updated.
 * The `Changes` file in the same distribution. The source for the version history and the 21 April 2002 first entry. Good for what changed. The dates on early entries are partial.
-* [The clock photo on the Internet Archive](http://web.archive.org/web/20210422020637/https://drbacchus.com/images/clock.jpg), the copy captured on 22 April 2021 of the photo that the README and POD point to at drbacchus.com/images/clock.jpg. It is a photo of Rich's own clock. It is the same file the live URL serves today.
 * [SushiClock.com](https://www.sushiclock.com/). The README points to it for sushi clocks. Its front page describes "Unique, handmade sushi, dim sum, manju and donut clocks". I opened the front page only. It is a shop, not a reference, and I found no vegetable clock on it. The images there belong to the shop and are not copied here.
-* The Internet Archive availability API, used to find the capture of the photo above. It reports what the archive holds, nothing more.
 
 ## See also
 
