@@ -25,8 +25,7 @@ This picture is a stand-in until the site has art of its own.
 
 ## The modules
 
-The modules are by Rich Bowen, except where a module page says
-otherwise. The traditions and calendar facts on each module page cite
+The modules are mine, except where a module page says otherwise. The traditions and calendar facts on each module page cite
 their own sources.
 
 ## The site

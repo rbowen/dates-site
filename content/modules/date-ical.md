@@ -1,7 +1,7 @@
 ---
 title: "Date::ICal"
 calendar: "iCalendar dates"
-summary: "Date objects for the iCalendar format. Written by Rich Bowen with the Reefknot project; now maintained by Michal Josef Špaček (SKIM)."
+summary: "Date objects for the iCalendar format. I wrote it with the Reefknot project; now maintained by Michal Josef Špaček (SKIM)."
 cpan: "Date-ICal"
 github: "michal-josef-spacek/Date-ICal"
 status: "2.682, May 2023"
@@ -21,9 +21,9 @@ The module's documentation describes it as "intended to be a base class for othe
 
 ## A little history
 
-Rich Bowen wrote Date::ICal in 2001. The Changes file records that on 2001-06-27 he moved it to the Reefknot repository on SourceForge, with the comment "I hope I don't regret this." The documentation credits "Rich Bowen, and the Reefknot team" and then says "Alas, Reefknot is no more." It points readers to the DateTime project for more modern modules.
+I wrote Date::ICal in 2001. The Changes file records that on 2001-06-27 I moved it to the Reefknot repository on SourceForge, with the comment "I hope I don't regret this." The documentation credits "Rich Bowen, and the Reefknot team" and then says "Alas, Reefknot is no more." It points readers to the DateTime project for more modern modules.
 
-The Changes file shows Rich committing to the module through 2009. That entry describes a move to Subversion and a documentation cleanup, and says that DateTime "is where you really should be looking for all of your Perl datetime needs." An unsigned 2011 entry applies a patch from Mark Alway and repeats the reminder to use the DateTime modules.
+The Changes file shows me committing to the module through 2009. That entry describes a move to Subversion and a documentation cleanup, and says that DateTime "is where you really should be looking for all of your Perl datetime needs." An unsigned 2011 entry applies a patch from Mark Alway and repeats the reminder to use the DateTime modules.
 
 In 2022 Michal Josef Špaček (SKIM) took over. His changes fix the year handling in `timegm()` so it takes a four-digit year, fix the documentation, repair a dead link to the DateTime project, and add licensing and build metadata. The release of 2023-05-24 removed the deprecation warning the module had printed. The licence is the same as Perl itself.
 
@@ -57,7 +57,7 @@ cpan Date::ICal
 
 ## Examples
 
-I ran this with the 2.682 source from CPAN, with the machine's time zone set to UTC. Date::ICal needs Date::Leapyear, which I loaded from Rich's copy.
+I ran this with the 2.682 source from CPAN, with the machine's time zone set to UTC. Date::ICal needs Date::Leapyear, which I loaded from my own copy.
 
 ```perl
 use Date::ICal;
@@ -112,5 +112,5 @@ I found no source outside the module's own files for Reefknot beyond what the Ch
 - [DateTime](https://metacpan.org/pod/DateTime), the module the Date::ICal documentation recommends for new work.
 - [DateTime::Format::ICal](https://metacpan.org/pod/DateTime::Format::ICal), which reads and writes iCalendar date strings with DateTime objects.
 - [Net::ICal](https://metacpan.org/pod/Net::ICal), listed in the module's own See Also.
-- [Date::Leapyear](/modules/date-leapyear/), a dependency of Date::ICal, written by Rich Bowen.
+- [Date::Leapyear](/modules/date-leapyear/), a dependency of Date::ICal, and also mine.
 - [Date::ICal on MetaCPAN](https://metacpan.org/dist/Date-ICal) and [on GitHub](https://github.com/michal-josef-spacek/Date-ICal).

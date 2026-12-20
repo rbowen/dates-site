@@ -129,7 +129,7 @@ Year must be an integer, not '2026.5' at -e line 1.
 - [Dominical letter, Wikipedia](https://en.wikipedia.org/wiki/Dominical_letter). Source for the Roman origin, the eight-letter and seven-letter runs, the meaning of "dominical", and the Catholic and Anglican leap-day rules. It quotes Thurston (1909) at length. Wikipedia is a pointer; the primary sources it cites carry the weight.
 - Herbert Thurston, "Dominical Letter", *The Catholic Encyclopedia*, vol. 5 (1909). I read it only as quoted in the Wikipedia article above. A reliable reference work for its time.
 - [Page of calendar for February (NYPL b12455533-426149)](https://commons.wikimedia.org/wiki/File:Page_of_calendar_for_February_(NYPL_b12455533-426149).tif), Wikimedia Commons. Source for the image. Commons dates it to 1260 and lists it as public domain; the manuscript is catalogued by the New York Public Library.
-- The module's own documentation (Date::SundayLetter 1.16), by Rich Bowen. Source for the table, the leap-year rule as implemented, the examples and the Easter-table use. It cites *The Oxford Companion to the Year* by Bonnie Blackburn and Leofranc Holford-Strevens (Oxford University Press, 1999), which I did not open.
+- The module's own documentation (Date::SundayLetter 1.16). Source for the table, the leap-year rule as implemented, the examples and the Easter-table use. It cites *The Oxford Companion to the Year* by Bonnie Blackburn and Leofranc Holford-Strevens (Oxford University Press, 1999), which I did not open.
 
 ## See also
 

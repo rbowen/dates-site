@@ -1,6 +1,6 @@
 ---
 title: "Dates"
-description: "Rich Bowen's Perl modules for calendars, holy days and weekday lore."
+description: "Perl modules for calendars, holy days and weekday lore."
 ---
 
 For many years I've been fascinated by calendars other than the everyday

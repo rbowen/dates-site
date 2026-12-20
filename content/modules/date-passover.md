@@ -48,7 +48,7 @@ You give it a Gregorian year from 1 to 9999. It tells you the Gregorian date of 
 * A bad year (missing, not an integer, or outside 1 to 9999) is an error. Version 1 only warned and returned a made-up answer.
 * Dates before 1583 use the proleptic Gregorian calendar, which is the Gregorian calendar extended backwards.
 
-Version 2.x does the Hebrew calendar exactly, with integer arithmetic. The author checked every year from 1 to 9999 against the Python `convertdate` library. The tests also check Rosh Hashanah's weekday and the year length for every year. Only core Perl modules are needed. The package also installs a command-line script, `passover`.
+Version 2.x does the Hebrew calendar exactly, with integer arithmetic. I checked every year from 1 to 9999 against the Python `convertdate` library. The tests also check Rosh Hashanah's weekday and the year length for every year. Only core Perl modules are needed. The package also installs a command-line script, `passover`.
 
 ## Install
 
@@ -135,7 +135,7 @@ passover 2027
 * [Hebrew calendar, Wikipedia](https://en.wikipedia.org/wiki/Hebrew_calendar): the lunisolar structure, the 19-year cycle and its leap years, the four postponement rules, year lengths, and the history of the calculated calendar (Hai Gaon, Hillel II, al-Khwarizmi, Maimonides, Karaites). A good overview with citations to scholarly works such as Sacha Stern's *Calendar and Community*. A pointer to those works, not proof by itself.
 * [Molad, Wikipedia](https://en.wikipedia.org/wiki/Molad): the mean month of 29 days, 12 hours and 793 parts. Useful, with the same caveat as above.
 * *Calendrical Calculations*, Nachum Dershowitz and Edward Reingold (Cambridge University Press). The method the module uses. I cite it as the module's documentation does and did not open the book.
-* [convertdate](https://github.com/fitnr/convertdate), the Python library the author used for checking. Named in the module's documentation. I did not open the library's pages.
+* [convertdate](https://github.com/fitnr/convertdate), the Python library I used for checking. Named in the module's documentation. I did not open the library's pages.
 * [MetaCPAN API](https://fastapi.metacpan.org/v1/release/DateTime-Calendar-Hebrew) and [the Date-Hebrew-Simple release record](https://fastapi.metacpan.org/v1/release/Date-Hebrew-Simple): the one-line descriptions of the two related modules. Reliable for what they say. I have not tried those modules.
 
 ## See also

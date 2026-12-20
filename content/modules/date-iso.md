@@ -22,7 +22,7 @@ An ISO year has 52 or 53 full weeks. Years in which 1 January or 31 December fal
 
 ## A little history
 
-The module has been around since 2001. Its version history, kept in the module's documentation, begins in April 2001 with the first object-oriented interface. The history is a catalogue of off-by-one mistakes. One entry says the `inverseiso` function "had never actually worked" until April 2001. The module's documentation credits Rick McCarty for the conversion algorithms and says every earlier error came from the author miscopying them.
+The module has been around since 2001. Its version history, kept in the module's documentation, begins in April 2001 with the first object-oriented interface. The history is a catalogue of off-by-one mistakes. One entry says the `inverseiso` function "had never actually worked" until April 2001. The module's documentation credits Rick McCarty for the conversion algorithms and says every earlier error came from my miscopying them.
 
 Version 1.31 reached CPAN on 7 March 2014. The module has not been modernized since. A refresh is planned.
 

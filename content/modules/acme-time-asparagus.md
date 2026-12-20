@@ -16,7 +16,7 @@ image:
 
 ## What it is
 
-Rich Bowen has a clock in his kitchen. It has no numbers. Where the numbers go, it has twelve little vegetables. The picture on this page is that clock.
+I have a clock in my kitchen. It has no numbers. Where the numbers go, it has twelve little vegetables. The picture on this page is that clock.
 
 This module tells time the way that clock does. Give it `2:53` and it says `Red Pepper before Carrot`. It also goes the other way: give it `Carrot past Onion` and it says `8:15`.
 
@@ -36,7 +36,7 @@ The module's own "Bugs" section says: "I suppose one could consider the very exi
 
 ## A little history
 
-The README is dated 21 April 2002. It says the idea came when Rich's four-year-old daughter Sarah did not yet know how to tell time. He told her to be ready to go somewhere "by asparagus". That got him thinking about a module to convert regular time to vegetable time, and maybe the other direction "if I got particularly bored."
+I wrote the README on 21 April 2002. The idea came when my daughter Sarah was four and did not yet know how to tell time. I told her to be ready to go somewhere "by asparagus". That got me thinking about a module to convert regular time to vegetable time, and maybe the other direction "if I got particularly bored."
 
 The README is signed "21 April, 2002, at about Tomato past Brussels Sprout." The first entry in the Changes file is also from 21 April 2002.
 
@@ -162,7 +162,7 @@ Cinnamon Roll past Blueberry Muffin
 
 ## Sources
 
-* The module's own README and POD documentation (`README` and `lib/Acme/Time/Asparagus.pm`, version 1.25). The source for the story of Sarah and the asparagus, the date, the rules and the jokes. It is the author's own account, written in 2002 and since updated.
+* The module's own README and POD documentation (`README` and `lib/Acme/Time/Asparagus.pm`, version 1.25). The source for the story of Sarah and the asparagus, the date, the rules and the jokes. It is my own account, written in 2002 and since updated.
 * The `Changes` file in the same distribution. The source for the version history and the 21 April 2002 first entry. Good for what changed. The dates on early entries are partial.
 * [SushiClock.com](https://www.sushiclock.com/). The README points to it for sushi clocks. Its front page describes "Unique, handmade sushi, dim sum, manju and donut clocks". I opened the front page only. It is a shop, not a reference, and I found no vegetable clock on it. The images there belong to the shop and are not copied here.
 
