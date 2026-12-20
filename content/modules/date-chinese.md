@@ -1,13 +1,13 @@
 ---
 title: "Date::Chinese"
 calendar: "The Chinese calendar"
-summary: "Name the year in the sixty-year stem-and-branch cycle. A small, old module; a refresh is planned."
+summary: "Name the year in the sixty-year stem-and-branch cycle."
 cpan: "Date-Chinese"
 github: "rbowen/date-chinese"
-status: "1.12, 2010"
+status: "1.16, December 2026"
 weight: 70
-version: "1.12"
-released: 2010-11-15
+version: "1.16"
+released: 2026-12-20
 image:
   file: "images/modules/date-chinese.jpg"
   alt: "A worn, printed page from a Chinese almanac of the 1830s. Three horizontal bands of vertical columns of characters, one band per year, each column headed by a month name and its length."
@@ -28,7 +28,7 @@ Years are also named, not only counted. The names come from the sexagenary cycle
 
 Date::Chinese is the small end of this. Give it a year number and it names that year: the animal and the element.
 
-This module has not been modernized. It is the version from 2010, and a refresh is planned. What is described below is what the code does today.
+Version 1.16 (December 2026) is the first new release since 2010. The answers are the same, checked for every year from -3000 to 5000. A year that is missing, fractional or not a number now stops with a clear error, instead of a warning and a made-up name.
 
 ## A little history
 
@@ -50,7 +50,7 @@ Things to know before relying on it:
 * It returns the element only, not the Heavenly Stem itself. Stems come in pairs that share an element (for example 2024 and 2025 are both wood), so you cannot tell the two years apart by the element alone.
 * It does not compute months, days, leap months or the date of the New Year.
 * The animal it calls `fowl` is the rooster or chicken in most English-language lists.
-* Its documentation says plainly that the interface is guaranteed to change.
+* Years before 1 AD work too. Year 0 is 1 BC.
 
 ## Install
 
@@ -66,7 +66,7 @@ cpan Date::Chinese
 
 ## Examples
 
-Run against version 1.12 from the module's source:
+These are from version 1.16.
 
 ```perl
 use Date::Chinese;
@@ -106,7 +106,15 @@ print "$_: ", yearofthe($_), "\n" for 2024 .. 2026;
 2026: Year of the horse, fire
 ```
 
-The module's test suite (`prove -Ilib t`) passes with 14 tests.
+A year that is not a whole number is an error:
+
+```perl
+yearofthe('next year');
+```
+
+```
+Year must be an integer, not 'next year' at example.pl line 3.
+```
 
 ## Sources
 

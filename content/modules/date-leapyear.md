@@ -4,10 +4,10 @@ calendar: "Leap years"
 summary: "Is this a leap year? The Gregorian rule, in one function."
 cpan: "Date-Leapyear"
 github: "rbowen/date-leapyear"
-status: "1.72, April 2009"
+status: "1.76, December 2026"
 weight: 80
-version: "1.72"
-released: 2009-04-02
+version: "1.76"
+released: 2026-12-20
 image:
   file: "images/modules/date-leapyear.jpg"
   alt: "The first page of a printed Latin papal bull. A large title reads Calendarium Gregorianum Perpetuum, followed by the name Gregorius Episcopus Servus Servorum Dei and the opening paragraph, which begins with a decorated capital I."
@@ -47,7 +47,7 @@ Date::Leapyear exports one function, `isleap`. Give it a year. It returns 1 if t
 
 Date::ICal requires Date::Leapyear (version 1.03 or later), so installing Date::ICal installs this module too.
 
-The module was last released in 2009. A refresh is planned.
+Version 1.76 (December 2026) is the first new release since 2009. The answers are the same. What changed: a year that is missing, empty, fractional or not a number now stops with a clear error, instead of a warning and a guess. The tests check every year from -4000 to 12000 against a count of days, and against DateTime and Time::Piece when they are installed. Date::ICal's own tests still pass with it.
 
 ## Install
 
@@ -95,6 +95,28 @@ Output:
 
 Notice that 1900 is missing. Under the Julian rule it would be there.
 
+Years before 1 AD work too. Year 0 is 1 BC, and it is a leap year:
+
+```perl
+print isleap(0), isleap(-1), isleap(-4), "\n";
+```
+
+Output:
+
+```
+101
+```
+
+A year that is not a whole number is an error:
+
+```perl
+isleap(2024.5);
+```
+
+```
+Year must be an integer, not '2024.5' at example.pl line 3.
+```
+
 If you already use DateTime or Time::Piece, you do not need this module. Both have the same check built in:
 
 ```perl
@@ -117,7 +139,7 @@ leap
 - [Wikipedia: Inter gravissimas](https://en.wikipedia.org/wiki/Inter_gravissimas). The 1582 bull, the ten dropped days, and the change to century leap years. A good starting place for primary sources.
 - [Wikipedia: Leap year](https://en.wikipedia.org/wiki/Leap_year). The Julian pattern of three common years and one leap year, the Gregorian rule, and the examples 1600, 2000, 1700, 1800, 1900.
 - [Wikimedia Commons: File:Inter-grav.jpg](https://commons.wikimedia.org/wiki/File:Inter-grav.jpg). The image, with its public domain label. Trustworthy for the license; the file page credits a calendar web page as the origin.
-- [Date::Leapyear 1.72 source](https://metacpan.org/pod/Date::Leapyear). The function and its comments. Run here to produce the output above.
+- [Date::Leapyear 1.76 documentation](https://metacpan.org/pod/Date::Leapyear). The function, its errors and the examples above.
 - [Date::ICal on MetaCPAN](https://metacpan.org/release/Date-ICal). Its dependency list, read through the MetaCPAN API, shows Date::Leapyear required at runtime (version 1.03). Reliable.
 
 ## See also
