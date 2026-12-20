@@ -94,7 +94,7 @@ cpan Date::Easter
 
 ## Examples
 
-Each example below was run against version 1.29.
+These are from version 1.29.
 
 Western, Orthodox and Julian Easter for 2026:
 
@@ -171,10 +171,10 @@ Gregorian reckoning, 2026:
 
 ## Sources
 
-- Claus Tøndering, [Easter, in *The Calendar FAQ*](https://www.tondering.dk/claus/cal/easter.php). Supports the rule for Easter, the golden number and epact, the algorithm the module follows, and the note on the 1923 change. A long-standing reference by one person. Good for the arithmetic. I read the whole page.
-- Wikipedia, [Date of Easter](https://en.wikipedia.org/wiki/Date_of_Easter). Supports the Nicaea and Dionysius Exiguus points, the Alexandrian origin of the computus and the golden number. A pointer to better sources, not proof. Several of its sentences carry "citation needed" tags, so I used only the claims backed by a footnote.
-- Date::Easter 1.29 documentation and source, in [the GitHub repository](https://github.com/rbowen/date-easter). Supports everything about what the functions do. Every example on this page was run against it.
-- Wikimedia Commons, [Bout Psalter-Hours, KB 79 K 11, computational tables for calculating the day of Easter](https://commons.wikimedia.org/wiki/File:Bout_Psalter-Hours_-_KB_79_K_11_-_Computational_tables_for_calculating_the_day_of_Easter_(folios_15v_and_16r).jpg). Source of the image, from the Koninklijke Bibliotheek (national library of the Netherlands). Commons marks it public domain. I read the license and credit through the Commons API.
+- Claus Tøndering, [Easter, in *The Calendar FAQ*](https://www.tondering.dk/claus/cal/easter.php). Supports the rule for Easter, the golden number and epact, the algorithm the module follows, and the note on the 1923 change. A long-standing reference by one person. Good for the arithmetic.
+- Wikipedia, [Date of Easter](https://en.wikipedia.org/wiki/Date_of_Easter). Supports the Nicaea and Dionysius Exiguus points, the Alexandrian origin of the computus and the golden number. A pointer to better sources. Only its footnoted claims are used here.
+- Date::Easter 1.29 documentation and source, in [the GitHub repository](https://github.com/rbowen/date-easter). Supports everything about what the functions do.
+- Wikimedia Commons, [Bout Psalter-Hours, KB 79 K 11, computational tables for calculating the day of Easter](https://commons.wikimedia.org/wiki/File:Bout_Psalter-Hours_-_KB_79_K_11_-_Computational_tables_for_calculating_the_day_of_Easter_(folios_15v_and_16r).jpg). Source of the image, from the Koninklijke Bibliotheek (national library of the Netherlands). Commons marks it public domain.
 
 ## See also
 

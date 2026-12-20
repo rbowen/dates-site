@@ -109,7 +109,7 @@ cpan Date::Discordian
 
 ## Examples
 
-These were run against version 2.14.
+These are from version 2.14.
 
 ```perl
 use Date::Discordian;
@@ -198,11 +198,11 @@ Celebrate Bureflux
 
 ## Sources
 
-* Date::Discordian 2.14: the module's source, `README`, `Changes`, `bin/pddate` and tests, read from the local repository. Supports everything about what the module does, its examples (all run for this page), and its own history. Primary source, with my jokes.
-* [Discordian calendar, Wikipedia](https://en.wikipedia.org/wiki/Discordian_calendar), read December 2026. Supports the seasons, week, YOLD count, St. Tib's Day, the holydays, the Principia page reference and the history of `ddate`. A good summary that cites the Principia. Check anything important against the Principia itself.
-* [Principia Discordia, Wikipedia](https://en.wikipedia.org/wiki/Principia_Discordia), read December 2026. Supports the authors and the 1963 and 1965 editions. Good for orientation. Not primary.
-* [Principia Discordia (1970), Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Principia_Discordia_(1970).djvu). The scan of the fourth edition, March 1970, used for the image on this page. Commons marks it public domain because it was published in the United States between 1931 and 1977 without a copyright notice. I viewed page 00034 of the scan, and its table matches the calendar described above, including the hyphen in "Prickle-Prickle" and "The Aftermath".
-* [`ddate(1)`](https://en.wikipedia.org/wiki/Discordian_calendar#Implementations): the Homebrew `ddate` installed on this computer was run for the comparison. Its output is as printed above. I did not read its source.
+* Date::Discordian 2.14: the module's source, `README`, `Changes`, `bin/pddate` and tests. Everything about what the module does, the examples, and its history. Primary source, with my jokes.
+* [Discordian calendar, Wikipedia](https://en.wikipedia.org/wiki/Discordian_calendar). The seasons, week, YOLD count, St. Tib's Day, the holydays, the Principia page reference and the history of `ddate`. A good summary that cites the Principia. Check anything important against the Principia itself.
+* [Principia Discordia, Wikipedia](https://en.wikipedia.org/wiki/Principia_Discordia). The authors and the 1963 and 1965 editions. A secondary source.
+* [Principia Discordia (1970), Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Principia_Discordia_(1970).djvu). The scan of the fourth edition, March 1970, used for the image on this page. Commons marks it public domain because it was published in the United States between 1931 and 1977 without a copyright notice. Page 00034 of the scan has the calendar table, including the hyphen in "Prickle-Prickle" and "The Aftermath".
+* [`ddate(1)`](https://en.wikipedia.org/wiki/Discordian_calendar#Implementations): the program the comparison above was run against.
 
 ## See also
 

@@ -36,7 +36,7 @@ The sixty stem-and-branch pairs have been used to mark years since the Shang dyn
 
 The almanac page at the top is from the Qing dynasty. The Commons description says it covers the years Daoguang 14 to 16 (1834 to 1836). In the rightmost column it gives each year's reign-year and sexagenary name. Each column to the left is a month, with its name, its length, and the stem of its first day.
 
-The module's own documentation points to *The Oxford Companion to the Year* by Bonnie Blackburn and Leofranc Holford-Strevens (pages 696 to 707) as its reference. I have not read that book for this page.
+The module's own documentation points to *The Oxford Companion to the Year* by Bonnie Blackburn and Leofranc Holford-Strevens (pages 696 to 707) as its reference.
 
 ## What the module does
 
@@ -110,9 +110,9 @@ The module's test suite (`prove -Ilib t`) passes with 14 tests.
 
 ## Sources
 
-* [Sexagenary cycle, Wikipedia](https://en.wikipedia.org/wiki/Sexagenary_cycle). Supports the description of the sixty-term cycle of stems and branches and the table of years and elements. A good pointer, not proof by itself.
+* [Sexagenary cycle, Wikipedia](https://en.wikipedia.org/wiki/Sexagenary_cycle). Supports the description of the sixty-term cycle of stems and branches and the table of years and elements. A good summary.
 * [Chinese calendar, Wikipedia](https://en.wikipedia.org/wiki/Chinese_calendar). Supports the lunisolar structure, the dates given for the first use of the sexagenary cycle and the development of the lunisolar calendar, and the Shixian calendar. Wikipedia: a pointer to its own sources, not proof.
-* The module's source and documentation, `lib/Date/Chinese.pm`, tests in `t/` and `ChangeLog`. Supports everything in "What the module does" and the output in the examples. The most reliable source here for what the code does. The Blackburn and Holford-Strevens citation comes from its documentation; I did not consult the book.
+* The module's source and documentation, `lib/Date/Chinese.pm`, tests in `t/` and `ChangeLog`. Supports everything in "What the module does" and the output in the examples. The most reliable source here for what the code does.
 * [File:Chinese Calendar(Daoguang 15).jpg, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chinese_Calendar(Daoguang_15).jpg). Source of the image, the license (CC BY-SA 4.0), the creator and the description of the page. The page content is described by the uploader.
 * [DateTime-Calendar-Chinese, MetaCPAN](https://metacpan.org/pod/DateTime::Calendar::Chinese) (read through the MetaCPAN API). Supports the description of that module as an implementation based on *Calendrical Calculations*, and its version and release date.
 

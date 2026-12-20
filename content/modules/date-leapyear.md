@@ -114,8 +114,8 @@ leap
 
 ## Sources
 
-- [Wikipedia: Inter gravissimas](https://en.wikipedia.org/wiki/Inter_gravissimas). The 1582 bull, the ten dropped days, and the change to century leap years. A pointer, not proof; it is a good starting place for primary sources.
-- [Wikipedia: Leap year](https://en.wikipedia.org/wiki/Leap_year). The Julian pattern of three common years and one leap year, the Gregorian rule, and the examples 1600, 2000, 1700, 1800, 1900. A pointer, not proof.
+- [Wikipedia: Inter gravissimas](https://en.wikipedia.org/wiki/Inter_gravissimas). The 1582 bull, the ten dropped days, and the change to century leap years. A good starting place for primary sources.
+- [Wikipedia: Leap year](https://en.wikipedia.org/wiki/Leap_year). The Julian pattern of three common years and one leap year, the Gregorian rule, and the examples 1600, 2000, 1700, 1800, 1900.
 - [Wikimedia Commons: File:Inter-grav.jpg](https://commons.wikimedia.org/wiki/File:Inter-grav.jpg). The image, with its public domain label. Trustworthy for the license; the file page credits a calendar web page as the origin.
 - [Date::Leapyear 1.72 source](https://metacpan.org/pod/Date::Leapyear). The function and its comments. Run here to produce the output above.
 - [Date::ICal on MetaCPAN](https://metacpan.org/release/Date-ICal). Its dependency list, read through the MetaCPAN API, shows Date::Leapyear required at runtime (version 1.03). Reliable.

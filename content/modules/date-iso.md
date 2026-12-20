@@ -56,7 +56,7 @@ If you only need week numbers and are starting new code, [DateTime](https://meta
 
 ## Examples
 
-These ran against the module source in this repository, using Date::ICal 2.682 from CPAN. Date::ICal was not installed on the test machine, so the run pointed Perl at a downloaded copy. Once Date::ICal is installed, the module loads and runs.
+These are from version 1.31. Date::ISO needs Date::ICal, so install that first.
 
 ```perl
 use Date::ISO;
@@ -136,7 +136,7 @@ Output:
 - [A Summary of the International Standard Date and Time Notation, Markus Kuhn](https://www.cl.cam.ac.uk/~mgk25/iso-time.html). Supports week 1 containing the first Thursday and 4 January, weeks starting on Monday, and week numbers running from 01 to 53. A well-known explainer by a university researcher; it is not the standard itself.
 - [DateTime, MetaCPAN](https://metacpan.org/pod/DateTime). Supports the description of `week`, `week_year` and `week_number`. The module's own documentation, so reliable for what the module does.
 - [DateTime::Format::ISO8601, MetaCPAN](https://metacpan.org/pod/DateTime::Format::ISO8601). Supports the statement that it parses ISO 8601 formats, including the week forms. The module's own documentation.
-- The `Date::ISO` source and documentation in this repository (`lib/Date/ISO.pm`, version 1.31). Supports the list of methods, the accepted string forms, the version history and the credit to Rick McCarty. The primary source for what the module does. I ran every example above against it.
+- The `Date::ISO` source and documentation (`lib/Date/ISO.pm`, version 1.31). Supports the list of methods, the accepted string forms, the version history and the credit to Rick McCarty. The primary source for what the module does.
 
 ## See also
 

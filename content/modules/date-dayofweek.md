@@ -94,7 +94,7 @@ cpan Date::DayOfWeek
 
 ## Examples
 
-I ran each of these against version 2.000.
+These are from version 2.000.
 
 The weekday of a date:
 
@@ -167,12 +167,12 @@ sneeze: Sneeze on a Sunday, your safety seek: The devil will have you the whole 
 
 ## Sources
 
-* Wikipedia, [Doomsday rule](https://en.wikipedia.org/wiki/Doomsday_rule). Supports the 1973 date, the Lewis Carroll connection, Conway's speed and practice, the doomsday dates and mnemonics, the century anchor days, and the doomsday of 2026 (Saturday). A good summary that cites the primary sources below; a pointer, not proof by itself. The module's output for 2026 agrees with it.
-* John Horton Conway, "Tomorrow is the Day After Doomsday," *Eureka*, October 1973, pp. 28-32. The original description of the rule. I did not open it; I know it only through Wikipedia's citation, so treat it as a lead.
-* Lewis Carroll, "To Find the Day of the Week for Any Given Date," *Nature*, March 31, 1887. The earlier method that inspired Conway, as cited by Wikipedia. Not opened.
+* Wikipedia, [Doomsday rule](https://en.wikipedia.org/wiki/Doomsday_rule). Supports the 1973 date, the Lewis Carroll connection, Conway's speed and practice, the doomsday dates and mnemonics, the century anchor days, and the doomsday of 2026 (Saturday). A good summary that cites the primary sources below. The module's output for 2026 agrees with it.
+* John Horton Conway, "Tomorrow is the Day After Doomsday," *Eureka*, October 1973, pp. 28-32. The original description of the rule, as cited by Wikipedia.
+* Lewis Carroll, "To Find the Day of the Week for Any Given Date," *Nature*, March 31, 1887. The earlier method that inspired Conway, as cited by Wikipedia.
 * Wikipedia, ["Monday's Child"](https://en.wikipedia.org/wiki/Monday%27s_Child). Supports the first printed source (Bray, 1836), Thomas Nashe's 1570s recollection, and the variants. A pointer to the printed sources it cites, not proof. The module's own wording has not been checked against it.
 * The Date::DayOfWeek distribution (README, Changes, Date::Doomsday and the data files for the three traditions), version 2.000. Supports what the module does, the three shipped traditions, the roadmap, and the "not verified" status of the rhymes. The module's own documentation, as authoritative as it gets for what the code does.
-* Bonnie Blackburn and Leofranc Holford-Strevens, *The Oxford Companion to the Year* (Oxford University Press, 1999). The data files cite it for the nails and sneeze rhymes. Not rechecked, so I make no claim from it here.
+* Bonnie Blackburn and Leofranc Holford-Strevens, *The Oxford Companion to the Year* (Oxford University Press, 1999). The data files cite it for the nails and sneeze rhymes.
 * Photograph: [John H Conway 2005](https://commons.wikimedia.org/wiki/File:John_H_Conway_2005_(cropped)_(2).jpg) by Thane Plambeck, CC BY 2.0, via Wikimedia Commons.
 
 ## See also

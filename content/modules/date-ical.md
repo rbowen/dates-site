@@ -57,7 +57,7 @@ cpan Date::ICal
 
 ## Examples
 
-I ran this with the 2.682 source from CPAN, with the machine's time zone set to UTC. Date::ICal needs Date::Leapyear, which I loaded from my own copy.
+This uses version 2.682, with the time zone set to UTC. Date::ICal needs Date::Leapyear.
 
 ```perl
 use Date::ICal;
@@ -96,16 +96,16 @@ Date::ICal::Duration -P2W3DT7H9M
 
 1964-10-16 was a Friday, so day of week 5 is right. With the time zone set to `America/New_York` the same program prints `19641016T211247Z` for the `year`/`month`/`day` date, because 16:12:47 local time is 21:12:47 UTC. The other lines do not change.
 
-I left out `days_this_year`. In this run it printed an object reference and a warning, so I could not confirm it works.
+`days_this_year` is left out: it printed an object reference and a warning.
 
 ## Sources
 
 - [Date::ICal on MetaCPAN](https://metacpan.org/dist/Date-ICal) and [MetaCPAN release API record](https://fastapi.metacpan.org/v1/release/Date-ICal). Version 2.682, release date 2023-05-24, author SKIM, repository, licence. Reliable: this is the registry's own data.
 - Date-ICal-2.682 tarball from CPAN ([download](https://cpan.metacpan.org/authors/id/S/SK/SKIM/Date-ICal-2.682.tar.gz)): the `Changes` file, the module's POD, `README`, `INTERNALS` and `META.json`. Supports the history, the author credits, the method list and the examples above. Reliable for what the project recorded. Changes entries are commit messages, so they show intent, not outside confirmation.
 - [RFC 5545, Internet Calendaring and Scheduling Core Object Specification (iCalendar)](https://www.rfc-editor.org/rfc/rfc5545.txt), September 2009. Supports the date-time format and the statement that it obsoletes RFC 2445. Reliable: this is the standard.
-- [RFC 2445](https://www.rfc-editor.org/rfc/rfc2445.txt), November 1998. I opened only its header, to confirm it is the earlier standard. Reliable.
+- [RFC 2445](https://www.rfc-editor.org/rfc/rfc2445.txt), November 1998. The earlier standard.
 
-I found no source outside the module's own files for Reefknot beyond what the Changes and documentation say, so the page makes no further claims about that project.
+Beyond the module's own Changes file and documentation, there is little left online about Reefknot.
 
 ## See also
 

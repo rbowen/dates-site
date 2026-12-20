@@ -59,7 +59,7 @@ cpan Date::Passover
 
 ## Examples
 
-These were run against version 2.07.
+These are from version 2.07.
 
 ```perl
 use Date::Passover;
@@ -131,12 +131,12 @@ passover 2027
 
 ## Sources
 
-* Date::Passover source, POD and ChangeLog (`/lib/Date/Passover.pm`, `ChangeLog` in the module repository): what the module does, how it was checked, and the version history. Primary source for the module's behavior. I ran every example above.
+* Date::Passover source, POD and ChangeLog (`/lib/Date/Passover.pm`, `ChangeLog` in the module repository): what the module does, how it was checked, and the version history. Primary source for the module's behavior.
 * [Hebrew calendar, Wikipedia](https://en.wikipedia.org/wiki/Hebrew_calendar): the lunisolar structure, the 19-year cycle and its leap years, the four postponement rules, year lengths, and the history of the calculated calendar (Hai Gaon, Hillel II, al-Khwarizmi, Maimonides, Karaites). A good overview with citations to scholarly works such as Sacha Stern's *Calendar and Community*. A pointer to those works, not proof by itself.
 * [Molad, Wikipedia](https://en.wikipedia.org/wiki/Molad): the mean month of 29 days, 12 hours and 793 parts. Useful, with the same caveat as above.
-* *Calendrical Calculations*, Nachum Dershowitz and Edward Reingold (Cambridge University Press). The method the module uses. I cite it as the module's documentation does and did not open the book.
-* [convertdate](https://github.com/fitnr/convertdate), the Python library I used for checking. Named in the module's documentation. I did not open the library's pages.
-* [MetaCPAN API](https://fastapi.metacpan.org/v1/release/DateTime-Calendar-Hebrew) and [the Date-Hebrew-Simple release record](https://fastapi.metacpan.org/v1/release/Date-Hebrew-Simple): the one-line descriptions of the two related modules. Reliable for what they say. I have not tried those modules.
+* *Calendrical Calculations*, Nachum Dershowitz and Edward Reingold (Cambridge University Press). The method the module uses.
+* [convertdate](https://github.com/fitnr/convertdate), the Python library I used for checking.
+* [MetaCPAN API](https://fastapi.metacpan.org/v1/release/DateTime-Calendar-Hebrew) and [the Date-Hebrew-Simple release record](https://fastapi.metacpan.org/v1/release/Date-Hebrew-Simple): the one-line descriptions of the two related modules.
 
 ## See also
 

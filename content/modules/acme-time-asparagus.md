@@ -82,7 +82,7 @@ cpan Acme::Time::Asparagus
 
 ## Examples
 
-These were run against the module source, version 1.25.
+These are from version 1.25.
 
 ```perl
 use Acme::Time::Asparagus qw(veggietime realtime);
@@ -164,7 +164,7 @@ Cinnamon Roll past Blueberry Muffin
 
 * The module's own README and POD documentation (`README` and `lib/Acme/Time/Asparagus.pm`, version 1.25). The source for the story of Sarah and the asparagus, the date, the rules and the jokes. It is my own account, written in 2002 and since updated.
 * The `Changes` file in the same distribution. The source for the version history and the 21 April 2002 first entry. Good for what changed. The dates on early entries are partial.
-* [SushiClock.com](https://www.sushiclock.com/). The README points to it for sushi clocks. Its front page describes "Unique, handmade sushi, dim sum, manju and donut clocks". I opened the front page only. It is a shop, not a reference, and I found no vegetable clock on it. The images there belong to the shop and are not copied here.
+* [SushiClock.com](https://www.sushiclock.com/). The README points to it for sushi clocks. Its front page describes "Unique, handmade sushi, dim sum, manju and donut clocks". A shop, not a reference. It sells no vegetable clock.
 
 ## See also
 

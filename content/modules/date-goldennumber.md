@@ -63,7 +63,7 @@ cpan Date::GoldenNumber
 
 ## Examples
 
-The first two are from the module's synopsis, and I ran them against version 1.23.
+The first two are from the module's synopsis.
 
 ```perl
 use Date::GoldenNumber;
@@ -148,11 +148,11 @@ That is 12 September 2026 and 23 September 2025. Outside 1900 to 2099 the formul
 
 ## Sources
 
-- [Date::GoldenNumber source and documentation, version 1.23](https://github.com/rbowen/date-goldennumber): the function, the errors, the Rosh Hashanah example, the Conway section and the distribution history. I read the module and its Changes file, and ran every example. Trust: it is the module itself.
-- [Wikipedia, "Golden number (time)"](https://en.wikipedia.org/wiki/Golden_number_(time)): the formula, Abbo of Fleury around 1000, Master William around 1162, the gold lettering, *Massa Compoti*, and the caption for the picture. A pointer, not proof. It cites C. Philipp E. Nothaft, *Scandalous Error* (Oxford University Press, 2018), pages 57-58, and W. E. van Wijk, *Le Nombre d'Or* (Nijhoff, 1936), which I did not open.
-- [Wikipedia, "Metonic cycle"](https://en.wikipedia.org/wiki/Metonic_cycle): Meton of Athens and 6,940 days, Babylonian and Hebrew use, and the cycle's use for Easter. A pointer, not proof.
-- [Wikipedia, "Doomsday rule"](https://en.wikipedia.org/wiki/Doomsday_rule): Conway devised it in 1973. It cites Conway's own article "Tomorrow is the Day After Doomsday," *Eureka*, October 1973, which I did not open. A pointer, not proof.
-- [Wikipedia, "John Horton Conway"](https://en.wikipedia.org/wiki/John_Horton_Conway): his dates and fields of work. A pointer, not proof.
+- [Date::GoldenNumber source and documentation, version 1.23](https://github.com/rbowen/date-goldennumber): the function, the errors, the Rosh Hashanah example, the Conway section and the distribution history. The module itself.
+- [Wikipedia, "Golden number (time)"](https://en.wikipedia.org/wiki/Golden_number_(time)): the formula, Abbo of Fleury around 1000, Master William around 1162, the gold lettering, *Massa Compoti*, and the caption for the picture. It cites C. Philipp E. Nothaft, *Scandalous Error* (Oxford University Press, 2018), pages 57-58, and W. E. van Wijk, *Le Nombre d'Or* (Nijhoff, 1936).
+- [Wikipedia, "Metonic cycle"](https://en.wikipedia.org/wiki/Metonic_cycle): Meton of Athens and 6,940 days, Babylonian and Hebrew use, and the cycle's use for Easter.
+- [Wikipedia, "Doomsday rule"](https://en.wikipedia.org/wiki/Doomsday_rule): Conway devised it in 1973. It cites Conway's own article "Tomorrow is the Day After Doomsday," *Eureka*, October 1973.
+- [Wikipedia, "John Horton Conway"](https://en.wikipedia.org/wiki/John_Horton_Conway): his dates and fields of work.
 - [Wikimedia Commons, "Calendarium Parisiense enh.jpg"](https://commons.wikimedia.org/wiki/File:Calendarium_Parisiense_enh.jpg): the picture. Commons lists it as public domain, by an unknown Paris scriptorium. The date comes from the Wikipedia caption.
 
 ## See also
