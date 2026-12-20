@@ -55,6 +55,7 @@ a:hover { text-decoration-thickness: 2px; }
   letter-spacing: 0.02em;
 }
 .brand span { color: var(--muted); font-weight: 400; font-size: 1rem; }
+.brand-icon { width: 1.75rem; height: 1.75rem; margin-right: 0.5rem; vertical-align: -0.3rem; }
 .site-header nav { display: flex; gap: 1.25rem; font-family: var(--sans); font-size: 0.95rem; }
 .site-header nav a { text-decoration: none; }
 

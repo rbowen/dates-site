@@ -5,11 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ site.Title }}: {{ site.Params.tagline }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Params.summary }}{{ . }}{{ else }}{{ site.Params.tagline }}{{ end }}{{ end }}">
+  <link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="any">
+  <link rel="icon" href="{{ "calendar.svg" | relURL }}" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
   <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="{{ "/" | relURL }}">Dates<span>.rcbowen.com</span></a>
+    <a class="brand" href="{{ "/" | relURL }}"><img class="brand-icon" src="{{ "calendar.svg" | relURL }}" alt="" width="28" height="28">Dates<span>.rcbowen.com</span></a>
     <nav>
       <a href="{{ "modules/" | relURL }}">Modules</a>
       <a href="{{ "credits/" | relURL }}">Credits</a>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Calendar</title>
+  <!-- A small calendar page in the site's lapis and gold -->
+  <rect x="6" y="10" width="52" height="48" rx="6" fill="#fffdf7" stroke="#1d3a8a" stroke-width="4"/>
+  <path d="M6 16a6 6 0 0 1 6-6h40a6 6 0 0 1 6 6v8H6z" fill="#1d3a8a"/>
+  <rect x="17" y="4" width="6" height="14" rx="3" fill="#c99a2e"/>
+  <rect x="41" y="4" width="6" height="14" rx="3" fill="#c99a2e"/>
+  <g fill="#1d3a8a">
+    <rect x="14" y="31" width="8" height="7" rx="1.5"/>
+    <rect x="28" y="31" width="8" height="7" rx="1.5"/>
+    <rect x="42" y="31" width="8" height="7" rx="1.5"/>
+    <rect x="14" y="44" width="8" height="7" rx="1.5"/>
+    <rect x="42" y="44" width="8" height="7" rx="1.5"/>
+  </g>
+  <rect x="28" y="44" width="8" height="7" rx="1.5" fill="#c99a2e"/>
+</svg>
