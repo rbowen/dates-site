@@ -4,10 +4,10 @@ calendar: "A joke, mostly"
 summary: "Time on the vegetable clock."
 cpan: "Acme-Time-Asparagus"
 github: "rbowen/acme-time-asparagus"
-status: "1.25, December 2026"
+status: "1.29, December 2026"
 weight: 110
-version: "1.25"
-released: 2026-12-17
+version: "1.29"
+released: 2026-12-22
 image:
   file: "images/modules/acme-time-asparagus.jpg"
   alt: "A white dinner plate used as a wall clock. Twelve small ceramic vegetables sit around the rim where the numbers would be: a tomato at one o'clock, a cabbage at twelve, a pumpkin at six. The hands are a green fork, a green spoon and a red knife."
@@ -18,7 +18,7 @@ image:
 
 Tells time on the Asparagus clock, which hangs in my kitchen.
 
-Easily customizable for your weird clock-with-no-numbers.
+Easily customizable for your weird clock-with-no-numbers. A new clock is just a data file: a name, a title, and the twelve things on the face.
 
 This module tells time the way that clock does. Give it `2:53` and it says `Red Pepper before Carrot`. It also goes the other way: give it `Carrot past Onion` and it says `8:15`.
 
@@ -43,6 +43,7 @@ The module was first published "21 April, 2002, at about Tomato past Brussels Sp
 * **1.04**: a patch from Kate Pugh of London.pm made the clock speak British English. That code is now `Acme::Time::Aubergine`. The README says the patch showed "that there are other people in the world that are just as silly as me."
 * **1.10**: a rearrangement. `Acme::Time::FooClock` holds the shared code, and each clock is a small module that supplies a list of things on the face. The README: "Please make your own clocks, and further pollute the world with silly code."
 * **1.23**: the other direction, `realtime`, arrived. So did the `veggietime` command, a donut clock, and a new license, the Apache License, Version 2.0.
+* **1.27 to 1.29**: every clock is now a JSON data file, read by a new module, `Acme::Time::Clock`. To add a clock you write a file, not a module. The first clock with no module at all is the original sushi clock, which is where this was headed back in 2002. `veggietime -l` lists the clocks.
 
 Sushi clocks are courtesy of DrForr. See the links below.
 
@@ -61,9 +62,45 @@ The same distribution has more clocks, and the code behind them:
 * `Acme::Time::Aubergine`: the vegetable clock in British English.
 * `Acme::Time::DimSum`: a dim sum clock.
 * `Acme::Time::Donut`: a donut clock.
-* `Acme::Time::FooClock`: the code behind all of them. Use it to make a clock of your own.
+* The sushi clock: the original sushi clock from SushiClock.com. It has no module of its own, just a data file.
+* `Acme::Time::Clock`: reads every clock from its data file. This is how you make a clock of your own.
+* `Acme::Time::FooClock`: the code behind all of them.
 
-The `veggietime` command does the same from the shell. `-c` picks the clock: `asparagus`, `aubergine`, `dimsum` or `donut`.
+The `veggietime` command does the same from the shell. `-c` picks the clock: `asparagus`, `aubergine`, `dimsum`, `donut`, `sushi`, or any clock you have added. `-l` lists them.
+
+## Make your own clock
+
+Got a clock with birds on it? Write a file called `birds.json`:
+
+```json
+{
+  "name": "birds",
+  "title": "The Bird Clock",
+  "function": "birdtime",
+  "hours": ["Robin", "Cardinal", "Blue Jay", "Goldfinch", "Chickadee", "Wren",
+            "Sparrow", "Mockingbird", "Bluebird", "Woodpecker", "Nuthatch", "Owl"]
+}
+```
+
+The `hours` go from one o'clock to twelve. You can also add a `description` and a `url`.
+
+Put the file in an `Acme/Time/Clock/` folder under any directory Perl searches for modules, such as one you add with `use lib` or `perl -I`. That's all. No module, no code:
+
+```
+$ veggietime -c birds 7:45
+Bluebird before Mockingbird
+```
+
+```perl
+use Acme::Time::Clock 'birds';
+print birdtime('3:10'), "\n";
+```
+
+```
+Cardinal past Blue Jay
+```
+
+The module checks the file when it reads it. Twelve names, no name twice, and no "past" or "before" inside a name, because a bird called "Half Past" would make phrases that read two ways. If something is wrong, the error says which file and what is wrong.
 
 ## Install
 
@@ -79,7 +116,7 @@ cpan Acme::Time::Asparagus
 
 ## Examples
 
-These are from version 1.25.
+These are from version 1.29.
 
 ```perl
 use Acme::Time::Asparagus qw(veggietime realtime);
@@ -144,6 +181,23 @@ print Acme::Time::Aubergine::veggietime('2:53'), "\n";
 Red Pepper before Carrot
 ```
 
+The sushi clock has no module, so you get it through `Acme::Time::Clock`:
+
+```perl
+use Acme::Time::Clock;
+
+my $clock = Acme::Time::Clock->new('sushi');
+print $clock->time('5:38'), "\n";
+print $clock->untime('Tekka before Tamago'), "\n";
+print join( ', ', Acme::Time::Clock->list ), "\n";
+```
+
+```
+Tekka before Tamago
+5:40
+asparagus, aubergine, dimsum, donut, sushi
+```
+
 The shell command, asking each clock for the time `8:15`:
 
 ```
@@ -155,17 +209,20 @@ $ veggietime -c dimsum 8:15
 Custard Tart past Fried Won Ton
 $ veggietime -c donut 8:15
 Cinnamon Roll past Blueberry Muffin
+$ veggietime -c sushi 8:15
+Uni past Tekka
 ```
 
 ## Sources
 
-* The module's own README and POD documentation (`README` and `lib/Acme/Time/Asparagus.pm`, version 1.25). The source for the story of Sarah and the asparagus, the date, the rules and the jokes. It is my own account, written in 2002 and since updated.
+* The module's own README and POD documentation (`README` and `lib/Acme/Time/Asparagus.pm`, version 1.29). The source for the story of Sarah and the asparagus, the date, the rules and the jokes. It is my own account, written in 2002 and since updated.
 * The `Changes` file in the same distribution. The source for the version history and the 21 April 2002 first entry. Good for what changed. The dates on early entries are partial.
 * [SushiClock.com](https://www.sushiclock.com/). The README points to it for sushi clocks. Its front page describes "Unique, handmade sushi, dim sum, manju and donut clocks". A shop, not a reference. It sells no vegetable clock.
+* [The Original Sushi Clock at SushiClock.com](https://www.sushiclock.com/sushi.html). The source for the twelve pieces of sushi in `sushi.json`, from Ebi at one o'clock to California Roll at twelve.
 
 ## See also
 
 * [Acme::Time::Asparagus on MetaCPAN](https://metacpan.org/pod/Acme::Time::Asparagus)
 * [Source and issues on GitHub](https://github.com/rbowen/acme-time-asparagus)
-* Sibling modules in the same distribution: [Acme::Time::Aubergine](https://metacpan.org/pod/Acme::Time::Aubergine), [Acme::Time::DimSum](https://metacpan.org/pod/Acme::Time::DimSum), [Acme::Time::Donut](https://metacpan.org/pod/Acme::Time::Donut), [Acme::Time::FooClock](https://metacpan.org/pod/Acme::Time::FooClock)
+* Sibling modules in the same distribution: [Acme::Time::Aubergine](https://metacpan.org/pod/Acme::Time::Aubergine), [Acme::Time::DimSum](https://metacpan.org/pod/Acme::Time::DimSum), [Acme::Time::Donut](https://metacpan.org/pod/Acme::Time::Donut), [Acme::Time::Clock](https://metacpan.org/pod/Acme::Time::Clock), [Acme::Time::FooClock](https://metacpan.org/pod/Acme::Time::FooClock)
 * [Sushi, dim sum, manju and donut clocks at SushiClock.com](https://www.sushiclock.com/)
