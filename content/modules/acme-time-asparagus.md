@@ -1,7 +1,7 @@
 ---
 title: "Acme::Time::Asparagus"
 calendar: "A joke, mostly"
-summary: "Time on the vegetable clock. A joke module, and proud of it."
+summary: "Time on the vegetable clock."
 cpan: "Acme-Time-Asparagus"
 github: "rbowen/acme-time-asparagus"
 status: "1.25, December 2026"
@@ -16,11 +16,13 @@ image:
 
 ## What it is
 
-I have a clock in my kitchen. It has no numbers. Where the numbers go, it has twelve little vegetables. The picture on this page is that clock.
+Tells time on the Asparagus clock, which hangs in my kitchen.
+
+Easily customizable for your weird clock-with-no-numbers.
 
 This module tells time the way that clock does. Give it `2:53` and it says `Red Pepper before Carrot`. It also goes the other way: give it `Carrot past Onion` and it says `8:15`.
 
-It lives in the Acme namespace, which is where CPAN keeps its jokes. The README is clear about the purpose. "So what is this really good for? Um. It's in the Acme namespace. It's purely for my amusement."
+Yes, it's in the Acme namespace. No, there's no practical purpose.
 
 The rules are short:
 
@@ -28,26 +30,21 @@ The rules are short:
 * The minutes use the same twelve vegetables, five minutes each. Carrot is fifteen minutes.
 * Time rounds to the nearest five minutes.
 * Up to half past, you get "Carrot past Onion". After half past, you get "Corn before Onion". On the hour you get the hour's vegetable alone.
-* The face has twelve hours. Midnight and noon are both Cabbage.
-
-The documentation opens with a quote from VeggieTales: "And now it's time for silly songs with Larry." The module's last line, the one Perl evaluates to say the file loaded cleanly, is a string: `"Look. It's a cebu!"`.
-
-The module's own "Bugs" section says: "I suppose one could consider the very existence of this module to be a bug. Also, I have never been quite sure if that thing was a brussels sprout or a cauliflower." The "Support" section says: "You're kidding, right? Stop being so silly!"
 
 ## A little history
 
-I wrote the README on 21 April 2002. The idea came when my daughter Sarah was four and did not yet know how to tell time. I told her to be ready to go somewhere "by asparagus". That got me thinking about a module to convert regular time to vegetable time, and maybe the other direction "if I got particularly bored."
+When my daughter was four and did not yet know how to tell time, I would tell her to be ready to go somewhere "by asparagus". That got me thinking about a module to convert regular time to vegetable time, and maybe the other direction.
 
-The README is signed "21 April, 2002, at about Tomato past Brussels Sprout." The first entry in the Changes file is also from 21 April 2002.
+The module was first published "21 April, 2002, at about Tomato past Brussels Sprout."
 
-The module grew over the years:
+## Change Log
 
 * **1.02**: "before" as well as "after", and defaulting to the current time. The README thanks sockmonk and phydeaux for the VeggieTales quotes.
 * **1.04**: a patch from Kate Pugh of London.pm made the clock speak British English. That code is now `Acme::Time::Aubergine`. The README says the patch showed "that there are other people in the world that are just as silly as me."
 * **1.10**: a rearrangement. `Acme::Time::FooClock` holds the shared code, and each clock is a small module that supplies a list of things on the face. The README: "Please make your own clocks, and further pollute the world with silly code."
 * **1.23**: the other direction, `realtime`, arrived. So did the `veggietime` command, a donut clock, and a new license, the Apache License, Version 2.0.
 
-The README mentions that sushi clocks exist too, a tip from DrForr. See the links below.
+Sushi clocks are courtesy of DrForr. See the links below.
 
 ## What the module does
 
