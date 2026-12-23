@@ -27,7 +27,7 @@ Martin Gardner knew Lewis Carroll's 1887 method from *Nature*, and told Conway a
 
 In 1999, Mark Alpert wrote in [Scientific American](https://www.scientificamerican.com/article/not-just-fun-and-games/) that Conway usually named the weekday of any date you gave him in under two seconds, and that his computer quizzed him with random dates every time he logged in. A former Princeton student recalls that the program was called `gad`, short for "gimme a date", and that it made him answer ten dates before he could use his workstation. No record time is given.
 
-## What I could not reach
+## What is not available online
 
 The text of *Winning Ways* and *The Book of Numbers*, the text of *Genius at Play*, and the MAA interview with Conway. Gardner's columns on Conway (Sprouts, Life, Hackenbush and others) do not mention Doomsday.
 
