@@ -29,7 +29,7 @@ In 1999, Mark Alpert wrote in [Scientific American](https://www.scientificameric
 
 ## Easter, Passover and Rosh Hashanah
 
-This is the part I could not confirm. One University of Texas course page, by William Jefferys, credits Conway with rules for Easter and Rosh Hashanah, and builds Passover from Rosh Hashanah. [The page](https://quasar.as.utexas.edu/BillInfo/ReligiousCalendars.html) uses the golden number: the year mod 19, plus 1. It names no publication, and No second source turned up. The 1973 article has nothing on Easter or the Jewish calendar. The attribution is unverified. The formulas themselves are ordinary calendar arithmetic. [Date::Easter](/modules/date-easter/), [Date::Passover](/modules/date-passover/) and [Date::GoldenNumber](/modules/date-goldennumber/) already cover the same ground.
+This part is unconfirmed. One University of Texas course page, by William Jefferys, credits Conway with rules for Easter and Rosh Hashanah, and builds Passover from Rosh Hashanah. [The page](https://quasar.as.utexas.edu/BillInfo/ReligiousCalendars.html) uses the golden number: the year mod 19, plus 1. It names no publication, and no second source turned up. The 1973 article has nothing on Easter or the Jewish calendar. The attribution is unverified. The formulas themselves are ordinary calendar arithmetic. [Date::Easter](/modules/date-easter/), [Date::Passover](/modules/date-passover/) and [Date::GoldenNumber](/modules/date-goldennumber/) already cover the same ground.
 
 To settle it, someone needs a print copy of *Winning Ways* volume 2 or *The Book of Numbers*, or an answer from Jefferys.
 
