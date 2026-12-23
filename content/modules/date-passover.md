@@ -36,7 +36,7 @@ A tradition, first mentioned by Hai Gaon (died 1038), credits Hillel II with the
 
 The rabbinic calendar counts years from creation (*anno mundi*). Adding 3761 to a Gregorian year number gives the Hebrew year that begins at Rosh Hashanah in that year. The module uses that offset.
 
-The calculation in the module comes from *Calendrical Calculations* by Nachum Dershowitz and Edward Reingold. Version 1 of the module used a Gauss/Conway approximation, which only worked for 1900 to 2099.
+The calculation in the module comes from *Calendrical Calculations* by Nachum Dershowitz and Edward Reingold. Version 1 of the module used a Gauss/Conway approximation, which only worked for 1900 to 2099. The only source located that credits Conway with a Rosh Hashanah rule is [a University of Texas course page](https://quasar.as.utexas.edu/BillInfo/ReligiousCalendars.html), which cites no publication.
 
 ## What the module does
 
@@ -136,6 +136,7 @@ passover 2027
 * [Molad, Wikipedia](https://en.wikipedia.org/wiki/Molad): the mean month of 29 days, 12 hours and 793 parts. Useful, with the same caveat as above.
 * *Calendrical Calculations*, Nachum Dershowitz and Edward Reingold (Cambridge University Press). The method the module uses.
 * [convertdate](https://github.com/fitnr/convertdate), the Python library I used for checking.
+* William H. Jefferys, [Religious calendars](https://quasar.as.utexas.edu/BillInfo/ReligiousCalendars.html), University of Texas. It credits Conway with the Easter and Rosh Hashanah rules, with Passover counted from Rosh Hashanah. No publication is cited, so the attribution is unconfirmed. See [John Conway and the calendar](/conway/).
 * [MetaCPAN API](https://fastapi.metacpan.org/v1/release/DateTime-Calendar-Hebrew) and [the Date-Hebrew-Simple release record](https://fastapi.metacpan.org/v1/release/Date-Hebrew-Simple): the one-line descriptions of the two related modules.
 
 ## See also

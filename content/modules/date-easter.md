@@ -173,6 +173,7 @@ Gregorian reckoning, 2026:
 
 - Claus Tøndering, [Easter, in *The Calendar FAQ*](https://www.tondering.dk/claus/cal/easter.php). Supports the rule for Easter, the golden number and epact, the algorithm the module follows, and the note on the 1923 change. A long-standing reference by one person. Good for the arithmetic.
 - Wikipedia, [Date of Easter](https://en.wikipedia.org/wiki/Date_of_Easter). Supports the Nicaea and Dionysius Exiguus points, the Alexandrian origin of the computus and the golden number. A pointer to better sources. Only its footnoted claims are used here.
+- William H. Jefferys, [Religious calendars](https://quasar.as.utexas.edu/BillInfo/ReligiousCalendars.html), University of Texas. It credits John Conway with a formula for Easter that uses the golden number, but cites no publication. That attribution is unconfirmed. The module does not use that formula. See [John Conway and the calendar](/conway/).
 - Date::Easter 1.29 documentation and source, in [the GitHub repository](https://github.com/rbowen/date-easter). Supports everything about what the functions do.
 - Wikimedia Commons, [Bout Psalter-Hours, KB 79 K 11, computational tables for calculating the day of Easter](https://commons.wikimedia.org/wiki/File:Bout_Psalter-Hours_-_KB_79_K_11_-_Computational_tables_for_calculating_the_day_of_Easter_(folios_15v_and_16r).jpg). Source of the image, from the Koninklijke Bibliotheek (national library of the Netherlands). Commons marks it public domain.
 

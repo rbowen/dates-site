@@ -34,13 +34,13 @@ Dates are in the proleptic Gregorian calendar. That means the Gregorian leap-yea
 
 ## A little history
 
-The Doomsday rule is an algorithm for finding the weekday of a given date. John Conway worked it out around 1972 and first published it in 1973, drawing on Lewis Carroll's earlier perpetual-calendar method. Martin Gardner had challenged him to simplify it. I wrote up what I found in [John Conway and the calendar](/conway/). It is simple enough to do mentally. Conway himself could usually give the right answer in under two seconds, and he trained by having his computer quiz him with random dates each time he logged on.
+The Doomsday rule is an algorithm for finding the weekday of a given date. John Conway worked it out around 1972 and first published it in 1973, drawing on Lewis Carroll's earlier perpetual-calendar method. According to [Scientific American](https://www.scientificamerican.com/article/calendar-algorithm/), Martin Gardner told Conway about Carroll's method and challenged him to simplify it. The rule is simple enough to do mentally. A [1999 Scientific American profile](https://www.scientificamerican.com/article/not-just-fun-and-games/) by Mark Alpert says Conway could usually give the right answer in under two seconds, and that his computer quizzed him with random dates each time he logged on. More, with sources, is on [John Conway and the calendar](/conway/).
 
 The idea is that each year has one weekday, its doomsday, on which certain dates always fall:
 
 * The last day of February (the 28th, or the 29th in a leap year).
 * 4/4, 6/6, 8/8, 10/10 and 12/12.
-* 9/5, 5/9, 7/11 and 11/7. The mnemonic is "I work from 9 to 5 at the 7-11."
+* 9/5, 5/9, 7/11 and 11/7. A common mnemonic for those four is "I work from 9 to 5 at the 7-11." It is not in Conway's 1973 article, and no dated source for it is known.
 * "March 0", which is the same day as the last day of February.
 
 Know the doomsday and you can count from the nearest doomsday date to any other date in the year. Each century has an anchor day, and the year's doomsday follows from the anchor and the last two digits of the year. For the Gregorian calendar the anchors repeat every 400 years: Tuesday for the 2000s, Sunday for the 2100s, Friday for the 1800s and Wednesday for the 1900s.
@@ -168,8 +168,10 @@ sneeze: Sneeze on a Sunday, your safety seek: The devil will have you the whole 
 ## Sources
 
 * Wikipedia, [Doomsday rule](https://en.wikipedia.org/wiki/Doomsday_rule). Supports the 1973 date, the Lewis Carroll connection, Conway's speed and practice, the doomsday dates and mnemonics, the century anchor days, and the doomsday of 2026 (Saturday). A good summary that cites the primary sources below. The module's output for 2026 agrees with it.
-* John Horton Conway, "Tomorrow is the Day After Doomsday," *Eureka* 36, October 1973, pp. 28-31. The original description of the rule. I read it in a Wayback Machine copy.
+* John Horton Conway, "Tomorrow is the Day After Doomsday," *Eureka* 36, October 1973, pp. 28-31. The original description of the rule. It says he worked it out "last year", so about 1972, and it credits Carroll. [A copy at the Wayback Machine](http://web.archive.org/web/20240907031643id_/https://www.archim.org.uk/eureka/archive/Eureka-36.pdf) is readable online.
 * Lewis Carroll, "To Find the Day of the Week for Any Given Date," *Nature*, March 31, 1887. The earlier method that inspired Conway, as cited by Wikipedia.
+* Chamberlain Fong, ["What Day Is Doomsday?"](https://www.scientificamerican.com/article/calendar-algorithm/), *Scientific American*. Supports Gardner telling Conway about Carroll's method and challenging him to simplify it. Mathworld, [Doomsday Algorithm](https://mathworld.wolfram.com/DoomsdayAlgorithm.html), cites the same *Eureka* article.
+* Mark Alpert, ["Not Just Fun and Games"](https://www.scientificamerican.com/article/not-just-fun-and-games/), *Scientific American*, April 1999. Supports Conway's speed and the random-date quiz on his computer.
 * Wikipedia, ["Monday's Child"](https://en.wikipedia.org/wiki/Monday%27s_Child). Supports the first printed source (Bray, 1836), Thomas Nashe's 1570s recollection, and the variants. A pointer to the printed sources it cites, not proof. The module's own wording has not been checked against it.
 * The Date::DayOfWeek distribution (README, Changes, Date::Doomsday and the data files for the three traditions), version 2.000. Supports what the module does, the three shipped traditions, the roadmap, and the "not verified" status of the rhymes. The module's own documentation, as authoritative as it gets for what the code does.
 * Bonnie Blackburn and Leofranc Holford-Strevens, *The Oxford Companion to the Year* (Oxford University Press, 1999). The data files cite it for the nails and sneeze rhymes.
