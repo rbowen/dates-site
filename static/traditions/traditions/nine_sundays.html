@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nine Sundays of nail-cutting: Date::DayOfWeek</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+<nav>
+<a href="../index.html">Traditions</a>
+<a href="../engine.html">The engine</a>
+<a href="../sources.html">Sources</a>
+<a href="https://metacpan.org/pod/Date::DayOfWeek">On MetaCPAN</a>
+<a href="https://github.com/rbowen/date-dayofweek">On GitHub</a>
+</nav>
+</header>
+<main>
+<h1>Nine Sundays of nail-cutting</h1>
+<p class="summary">Cutting the finger-nails nine Sundays in succession brings the sweetheart to dine.</p>
+<dl class="facts">
+<dt>Region</dt><dd>Alabama</dd>
+<dt>Era</dt><dd>recorded in 1896</dd>
+<dt>Cycle</dt><dd>weekday</dd>
+<dt>Wording</dt><dd>Verified</dd>
+</dl>
+<p>Bergen's Current Superstitions (1896) records at no. 300, labelled Alabama, that if you cut your finger-nails nine Sundays in succession, your sweetheart will dine with you. The item appears among entries about future husbands and wives.</p>
+<p>Bergen gives no explanation and does not say who cuts the nails. The tradition names Sunday only, so the data file has a Sunday row and no other day. The row is returned for any Sunday, because the date lookup sees a single date and cannot check that nine Sundays in a row were used.</p>
+<p>Bergen breaks the line after &quot;your&quot;; the row joins it with a space. The engine sees one date, so it cannot check that the nine Sundays were consecutive. Bergen gives no gender and no explanation, and no other source for the saying was found.</p>
+<h2>The text</h2>
+<pre>Cut your finger-nails nine Sundays in succession, and your
+sweetheart will dine with you.</pre>
+<h2>Days</h2>
+<table>
+<thead><tr><th scope="col">Day</th><th scope="col">Text</th></tr></thead>
+<tbody>
+<tr><th scope="row">sunday</th><td>Cut your finger-nails nine Sundays in succession, and your sweetheart will dine with you.</td></tr>
+</tbody>
+</table>
+<h2>Examples</h2>
+<p>2026-12-13:</p>
+<pre><code>print lore( 13, 12, 2026, 'nine_sundays' ), &quot;\n&quot;;  # Cut your finger-nails nine Sundays in succession, and your sweetheart will dine with you.</code></pre>
+<pre><code>$ dayofweek --lore nine_sundays 2026-12-13
+Cut your finger-nails nine Sundays in succession, and your sweetheart will dine with you.</code></pre>
+<h2>Sources</h2>
+<p>The wording is verified against an opened source of grade A or B.</p>
+<p>Every source found is listed, reliable or not. Grade A is a scholarly or period source that was read. Grade B is a secondary source that names its own sources. Grade C is a popular site, a pointer and not proof.</p>
+<ul class="sources">
+<li><a href="https://www.gutenberg.org/cache/epub/18992/pg18992.txt">Fanny D. Bergen, ed., Current Superstitions: Collected from the Oral Tradition of English Speaking Folk (Boston and New York: Houghton, Mifflin and Company, for the American Folk-Lore Society, 1896), no. 300</a><br><span class="grade">Grade A.</span> Opened. Wording of the row and the place label Alabama.</li>
+</ul>
+<h2>Links</h2>
+<ul>
+<li><a href="https://metacpan.org/pod/Date::DayOfWeek::Lore::NineSundays">Date::DayOfWeek::Lore::NineSundays on MetaCPAN</a></li>
+<li><a href="https://github.com/rbowen/date-dayofweek/blob/main/lib/Date/DayOfWeek/Lore/nine_sundays.json">The data file on GitHub</a></li>
+<li><a href="https://github.com/rbowen/date-dayofweek/issues?q=Nine%20Sundays%20of%20nail-cutting">Tickets about it</a></li>
+<li><a href="../index.html">All the traditions</a></li>
+</ul>
+</main>
+<footer>
+<p>Built from the data files in Date::DayOfWeek 2.032. Licensed under the Apache License, Version 2.0.</p>
+</footer>
+</body>
+</html>

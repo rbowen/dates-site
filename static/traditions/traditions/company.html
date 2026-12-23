@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company on Sunday or Monday: Date::DayOfWeek</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+<nav>
+<a href="../index.html">Traditions</a>
+<a href="../engine.html">The engine</a>
+<a href="../sources.html">Sources</a>
+<a href="https://metacpan.org/pod/Date::DayOfWeek">On MetaCPAN</a>
+<a href="https://github.com/rbowen/date-dayofweek">On GitHub</a>
+</nav>
+</header>
+<main>
+<h1>Company on Sunday or Monday</h1>
+<p class="summary">Company on Sunday means company all the week, and company on Monday means company every day of the week.</p>
+<dl class="facts">
+<dt>Region</dt><dd>New England; general in the United States</dd>
+<dt>Era</dt><dd>recorded in 1896</dd>
+<dt>Cycle</dt><dd>weekday</dd>
+<dt>Wording</dt><dd>Verified</dd>
+</dl>
+<p>Bergen's Current Superstitions (1896) records two items about visitors. No. 743, labelled New England, says that company on Sunday means company all the week. No. 744, labelled General in the United States, says that if you have company on Monday, you will have company every day in the week.</p>
+<p>The two items are worded differently, and each is kept as Bergen prints it. They sit among a run of entries on signs of company, which also includes a stranger's chair and a dropped dish-cloth. No origin is given. The tradition is kept separate from any omen about a guest arriving on a Monday.</p>
+<p>The two items are worded differently, and each is kept as Bergen prints it. The numbering is that of the Project Gutenberg text of Bergen. Bergen does not mention the Russian omen about a guest on Monday.</p>
+<h2>The text</h2>
+<pre>Company on Sunday means company all the week.
+If you have company on Monday, you will have company every day in the week.</pre>
+<h2>Days</h2>
+<table>
+<thead><tr><th scope="col">Day</th><th scope="col">Text</th></tr></thead>
+<tbody>
+<tr><th scope="row">sunday</th><td>Company on Sunday means company all the week.</td></tr>
+<tr><th scope="row">monday</th><td>If you have company on Monday, you will have company every day in the week.</td></tr>
+</tbody>
+</table>
+<h2>Examples</h2>
+<p>2026-12-13:</p>
+<pre><code>print lore( 13, 12, 2026, 'company' ), &quot;\n&quot;;  # Company on Sunday means company all the week.</code></pre>
+<pre><code>$ dayofweek --lore company 2026-12-13
+Company on Sunday means company all the week.</code></pre>
+<p>2026-12-14:</p>
+<pre><code>print lore( 14, 12, 2026, 'company' ), &quot;\n&quot;;  # If you have company on Monday, you will have company every day in the week.</code></pre>
+<pre><code>$ dayofweek --lore company 2026-12-14
+If you have company on Monday, you will have company every day in the week.</code></pre>
+<h2>Sources</h2>
+<p>The wording is verified against an opened source of grade A or B.</p>
+<p>Every source found is listed, reliable or not. Grade A is a scholarly or period source that was read. Grade B is a secondary source that names its own sources. Grade C is a popular site, a pointer and not proof.</p>
+<ul class="sources">
+<li><a href="https://www.gutenberg.org/cache/epub/18992/pg18992.txt">Fanny D. Bergen, ed., Current Superstitions: Collected from the Oral Tradition of English Speaking Folk (Boston and New York: Houghton, Mifflin and Company, for the American Folk-Lore Society, 1896), nos. 743 and 744</a><br><span class="grade">Grade A.</span> Opened. Wording and place labels of both rows.</li>
+</ul>
+<h2>Links</h2>
+<ul>
+<li><a href="https://metacpan.org/pod/Date::DayOfWeek::Lore::Company">Date::DayOfWeek::Lore::Company on MetaCPAN</a></li>
+<li><a href="https://github.com/rbowen/date-dayofweek/blob/main/lib/Date/DayOfWeek/Lore/company.json">The data file on GitHub</a></li>
+<li><a href="https://github.com/rbowen/date-dayofweek/issues?q=Company%20on%20Sunday%20or%20Monday">Tickets about it</a></li>
+<li><a href="../index.html">All the traditions</a></li>
+</ul>
+</main>
+<footer>
+<p>Built from the data files in Date::DayOfWeek 2.032. Licensed under the Apache License, Version 2.0.</p>
+</footer>
+</body>
+</html>

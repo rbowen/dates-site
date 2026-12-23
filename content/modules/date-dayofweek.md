@@ -4,10 +4,10 @@ calendar: "The seven-day week"
 summary: "Any date's weekday by John Conway's Doomsday rule, and what weekday traditions say about it: \"Monday's child is fair of face\" and fifty more from around the world."
 cpan: "Date-DayOfWeek"
 github: "rbowen/date-dayofweek"
-status: "2.000, December 2026"
+status: "2.032, December 2026"
 weight: 10
-version: "2.000"
-released: 2026-12-19
+version: "2.032"
+released: 2026-12-23
 image:
   file: "images/modules/date-dayofweek.jpg"
   alt: "A close portrait of John H. Conway in profile, with tousled hair and a grey beard, looking to the right."
@@ -28,7 +28,7 @@ Date::DayOfWeek is really a small family of modules:
 
 * **Date::Doomsday** finds the "doomsday" of a year, the weekday on which a handful of easy-to-remember dates always fall.
 * **Date::DayOfWeek** uses doomsday to give the weekday of any date.
-* **Date::DayOfWeek::Lore** is new in version 2.000. It reads weekday *traditions*: things people have believed about the days of the week, such as what it means to be born on a Monday, or to sneeze on a Friday.
+* **Date::DayOfWeek::Lore** reads weekday *traditions*: things people have believed about the days of the week, such as what it means to be born on a Monday, or to sneeze on a Friday.
 
 Dates are in the proleptic Gregorian calendar. That means the Gregorian leap-year rules are used for every year, including years before 1582 and year 0. If you are looking at a date from a place that still used the Julian calendar, the answer is for the Gregorian reckoning, not for what the locals wrote on their calendars.
 
@@ -57,23 +57,31 @@ The weekday traditions are older still. The best-known one in English, "Monday's
 
 Bad input croaks. A month 13 or a year that is not a number is an error, not a quiet guess.
 
-**`lore( day, month, year, tradition )`** is the new engine in 2.000. Each tradition is a data file, so a new tradition needs no new code. You give it a date and the name of a tradition, and it returns what that tradition says about that weekday. Three traditions ship in 2.000:
+**`lore( day, month, year, tradition )`** is the engine. Each tradition is a data file, so a new tradition needs no new code. You give it a date and the name of a tradition, and it returns what that tradition says about that weekday, as text. **`lore_row()`** takes the same arguments and gives the text and then the row's other fields. Eleven traditions ship so far:
 
-* **birthday**: the "Monday's child" rhyme, a child's nature from the weekday of birth.
+* **birthday**: the "Monday's child" rhyme, a child's nature from the weekday of birth. It also has four other wordings, from Bergen (two), Northall and Harper's Weekly.
 * **nails**: what cutting your fingernails on each weekday will bring.
-* **sneeze**: what a sneeze on each weekday foretells.
+* **sneeze**: what a sneeze on each weekday foretells, with a New England variant for Saturday.
+* **unlucky**: Friday as a bad day for travel, new work, sailing, nail-cutting and moving house.
+* **sundays_sail**: "Sunday's sail will never fail," a Newfoundland couplet.
+* **old_shoes**: old shoes buried on Monday morning to keep the devil down.
+* **company**: company on Sunday or Monday means company all the week.
+* **nine_sundays**: cut your finger-nails nine Sundays in succession and your sweetheart will dine with you.
+* **baby**: take the baby first into the sunlight on Sunday, and Thursday's lucky hour for birth.
+* **solomon_grundy**: the nursery rhyme that gives a life one event a day.
+* **rit_vendredi**: the French proverb "Tel qui rit vendredi, dimanche pleurera."
 
-The older modules Date::DayOfWeek::Birthday, ::Nails and ::Sneeze are still there, as short ways to read these three.
+Each tradition has [a page of its own](/traditions/index.html) with its text, the days, examples, and every source that was found, graded A, B or C, with whether it was opened. The wording of the older three rhymes is still marked **not yet verified**: it is the wording this module has carried since 2001, and the sources show it differs from the printed texts in places.
 
-The three rhymes are marked **not yet verified**. The wording is the one this module has carried since 2001, and it has not yet been checked against sources. Other versions of the rhymes exist. Checking them, and adding the variants, is tracked in the project's issues.
+The older modules Date::DayOfWeek::Birthday, ::Nails and ::Sneeze are still there, as short ways to read the first three.
 
-**The date object.** `Date::DayOfWeek->new( day, month, year )` takes a day, month and year, a `YYYY-MM-DD` date, another date object, or nothing for today. It has the methods `day`, `month`, `year`, `hour`, `dayofweek`, `dayname`, `lore`, `traditions`, `cycle` and `cycles`, and it prints as `YYYY-MM-DD`.
+**The date object.** `Date::DayOfWeek->new( day, month, year )` takes a day, month and year, a `YYYY-MM-DD` date, another date object, or nothing for today. It has the methods `day`, `month`, `year`, `hour`, `dayofweek`, `dayname`, `lore`, `lore_row`, `traditions`, `cycle` and `cycles`, and it prints as `YYYY-MM-DD`.
 
 **The `dayofweek` script.** Installing the modules also installs a command-line program, `dayofweek`, for dates, doomsdays and traditions.
 
 ### The roadmap
 
-Version 2.000 is the engine and the first three traditions. More than fifty weekday traditions from around the world are planned: wedding and washing rhymes, Akan day names, Thai day colors, the Javanese weton, the Aztec 260-day count, and more. The plan is public:
+The engine and eleven traditions are in. More than fifty weekday traditions from around the world are planned: wedding and washing rhymes, Akan day names, Thai day colors, the Javanese weton, the Aztec 260-day count, and more. The plan is public:
 
 * The roadmap as a board and timeline: <https://github.com/users/rbowen/projects/1>
 * The sprints, in order: <https://github.com/rbowen/date-dayofweek/milestones>
@@ -94,7 +102,7 @@ cpan Date::DayOfWeek
 
 ## Examples
 
-These are from version 2.000.
+These are from version 2.032.
 
 The weekday of a date:
 
@@ -174,13 +182,15 @@ sneeze: Sneeze on a Sunday, your safety seek: The devil will have you the whole 
 * Mark Alpert, ["Not Just Fun and Games"](https://www.scientificamerican.com/article/not-just-fun-and-games/), *Scientific American*, April 1999. Supports Conway's speed and the random-date quiz on his computer.
 * Andrew Parr, [gad](https://github.com/andrewparr/gad), an open source C++ reimplementation of the practice program that Siobhan Roberts describes in *Genius at Play*. Supports the program's name, GAD ("gimme a date"), and the ten random dates at login.
 * Wikipedia, ["Monday's Child"](https://en.wikipedia.org/wiki/Monday%27s_Child). Supports the first printed source (Bray, 1836), Thomas Nashe's 1570s recollection, and the variants. A pointer to the printed sources it cites, not proof. The module's own wording has not been checked against it.
-* The Date::DayOfWeek distribution (README, Changes, Date::Doomsday and the data files for the three traditions), version 2.000. Supports what the module does, the three shipped traditions, the roadmap, and the "not verified" status of the rhymes. The module's own documentation, as authoritative as it gets for what the code does.
+* The Date::DayOfWeek distribution (README, Changes, Date::Doomsday and the data files for the eleven traditions), version 2.032. Supports what the module does, the shipped traditions, the roadmap, and the "not verified" status of the three older rhymes. The module's own documentation, as authoritative as it gets for what the code does.
 * Bonnie Blackburn and Leofranc Holford-Strevens, *The Oxford Companion to the Year* (Oxford University Press, 1999). The data files cite it for the nails and sneeze rhymes.
+* Every source for every tradition, graded, is on [the sources page](/traditions/sources.html). The wording of the eight newer traditions comes mostly from Fanny D. Bergen, *Current Superstitions* (1896), on [Project Gutenberg](https://www.gutenberg.org/cache/epub/18992/pg18992.txt).
 * Photograph: [John H Conway 2005](https://commons.wikimedia.org/wiki/File:John_H_Conway_2005_(cropped)_(2).jpg) by Thane Plambeck, CC BY 2.0, via Wikimedia Commons.
 
 ## See also
 
 * [Date::DayOfWeek on MetaCPAN](https://metacpan.org/pod/Date::DayOfWeek) and [Date::Doomsday](https://metacpan.org/pod/Date::Doomsday)
+* [The traditions, with their sources](/traditions/index.html)
 * [Source on GitHub](https://github.com/rbowen/date-dayofweek)
 * [Date::SundayLetter](/modules/date-sundayletter/), a companion module for the weekday calendar
 * [Date::LeapYear](/modules/date-leapyear/), which answers whether a year is a leap year

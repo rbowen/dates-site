@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monday's child: the birth-day rhyme: Date::DayOfWeek</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+<nav>
+<a href="../index.html">Traditions</a>
+<a href="../engine.html">The engine</a>
+<a href="../sources.html">Sources</a>
+<a href="https://metacpan.org/pod/Date::DayOfWeek">On MetaCPAN</a>
+<a href="https://github.com/rbowen/date-dayofweek">On GitHub</a>
+</nav>
+</header>
+<main>
+<h1>Monday's child: the birth-day rhyme</h1>
+<p class="summary">A child's nature from the weekday of their birth.</p>
+<dl class="facts">
+<dt>Region</dt><dd>England, and English-speaking countries</dd>
+<dt>Cycle</dt><dd>weekday</dd>
+<dt>Wording</dt><dd>Not verified</dd>
+</dl>
+<p>The rhyme gives a character or fortune to a child according to the weekday of birth. The day is the calendar weekday; none of the sources listed below counts by the hour of birth or from any other starting point.</p>
+<p>The earliest printed copy found is in Anna Eliza Bray, Traditions, Legends, Superstitions, and Sketches of Devonshire (1836), vol. 2, letter on Tavistock, pp. 287-288. Bray calls it a poetical adage common in her town and prints Monday to Saturday as 'Monday's child is fair in face' through 'Saturday's child works hard for its living', followed by 'And a child that's born on a Christmas day, / Is fair and wise, good and gay.' James Orchard Halliwell reprinted the same eight lines under 'Days of Birth' in Popular Rhymes and Nursery Tales (1849). Wikipedia names Bray as the first record and cites Iona and Peter Opie, The Oxford Dictionary of Nursery Rhymes, for the modern text.</p>
+<p>American collections from the 1890s print Sunday-first and 'bairn' versions and give the Sabbath line as 'Is bonny and blithe, and good and gay' or 'Is blithe and bonny, good and gay' (Bergen, Current Superstitions, 1896, items 1 and 2; Lang, The Nursery Rhyme Book, 1897). Bergen's items also move several lines: in one, Wednesday's child is 'sour and sad', Thursday's is 'merry and glad' and Saturday's must 'work for a living'. In the other, Friday's bairn is 'a child of woe' and Saturday's 'has far to go'. A note under item 2 reads 'Some put it, Sunday's child shall never know want.'</p>
+<p>Wikipedia also records a 1887 American text in which Friday's child is full of woe, a Sunday-first version in G. F. Northall, English Folk-rhymes (1892), and the older practice of telling a child's luck by the day of birth, which it traces to Thomas Nashe's account of Suffolk children's tales in the 1570s. Wikipedia reports these from other books; they were not read directly for this page. Wikipedia gives the rhyme Roud Folk Song Index number 19526.</p>
+<p>The Sunday line shipped with this tradition, 'The child that is born on the Sabbath day is great, and good, and fair, and gay', was not found in any of the sources above. The sources listed below give the Sabbath line as 'bonny and blithe and good and gay' (Lang), 'Is blithe and bonny, good and gay' (Bergen, item 2) or the Christmas Day line (Bray, Halliwell). No source for the shipped Sunday wording is known, and the shipped Friday and Saturday lines also differ from the sources listed below (see notes).</p>
+<p>The wording is the one Date::DayOfWeek::Birthday has used since 2001, and it is not verified. Monday to Thursday and Friday match Bray (1836) and Halliwell (1849). The shipped Saturday, 'works hard for his living', differs from 'its living' in Bray, Halliwell and Lang, from 'a living' in modern texts and from Bergen's 'must work for a living'. The shipped Sunday line, 'great, and good, and fair, and gay', is in none of the sources listed here as opened. The closest are 'bonny and blithe and good and gay' (Lang) and 'Is blithe and bonny, good and gay' (Bergen). The 2001 note that other versions end 'witty and wise and good and gay' also has no source in this list. Issue #1 on GitHub adds the regional variants and checks the wording.</p>
+<h2>The text</h2>
+<pre>Monday's child is fair of face.
+Tuesday's child is full of grace.
+Wednesday's child is full of woe.
+Thursday's child has far to go.
+Friday's child is loving and giving.
+Saturday's child works hard for his living.
+The child that is born on the Sabbath day
+is great, and good, and fair, and gay.</pre>
+<h2>Days</h2>
+<table>
+<thead><tr><th scope="col">Day</th><th scope="col">Text</th></tr></thead>
+<tbody>
+<tr><th scope="row">sunday</th><td>The child that is born on the Sabbath day<br>is great, and good, and fair, and gay.</td></tr>
+<tr><th scope="row">monday</th><td>Monday's child is fair of face.</td></tr>
+<tr><th scope="row">tuesday</th><td>Tuesday's child is full of grace.</td></tr>
+<tr><th scope="row">wednesday</th><td>Wednesday's child is full of woe.</td></tr>
+<tr><th scope="row">thursday</th><td>Thursday's child has far to go.</td></tr>
+<tr><th scope="row">friday</th><td>Friday's child is loving and giving.</td></tr>
+<tr><th scope="row">saturday</th><td>Saturday's child works hard for his living.</td></tr>
+</tbody>
+</table>
+<h2>Options and variants</h2>
+<h3>The Baldwinsville, New York version (Bergen, 1896)</h3>
+<p><code>variant =&gt; 'baldwinsville_ny'</code></p>
+<p>Wednesday is sour and sad, Thursday merry and glad, and the Sabbath child blithe and bonny.</p>
+<table>
+<thead><tr><th scope="col">Day</th><th scope="col">Text</th></tr></thead>
+<tbody>
+<tr><th scope="row">sunday</th><td>But the child that is born on the Sabbath day<br>Is blithe and bonny, good and gay.</td></tr>
+<tr><th scope="row">monday</th><td>Monday's child is fair of face,</td></tr>
+<tr><th scope="row">tuesday</th><td>Tuesday's child is full of grace,</td></tr>
+<tr><th scope="row">wednesday</th><td>Wednesday's child is sour and sad,</td></tr>
+<tr><th scope="row">thursday</th><td>Thursday's child is merry and glad,</td></tr>
+<tr><th scope="row">friday</th><td>Friday's child is loving and giving,</td></tr>
+<tr><th scope="row">saturday</th><td>Saturday's child must work for a living;</td></tr>
+</tbody>
+</table>
+<p>Bergen prints this as no. 2 of Current Superstitions, credited to Baldwinsville, N.Y. A line below it reads '(Some put it, Sunday's child shall never know want.)'; that is a second ending for the Sabbath child, not a row. Northall (1892, p. 161) prints a 'Born on ...' form with the same Wednesday and Thursday pairing (Wednesday sour and sad, Thursday merry and glad); his 'Born of a ...' column swaps the two.</p>
+<ul class="sources">
+<li><a href="https://www.gutenberg.org/cache/epub/18992/pg18992.txt">Fanny D. Bergen, Current Superstitions (Boston and New York: Houghton, Mifflin, for the American Folk-Lore Society, 1896), no. 2</a><br><span class="grade">Grade A.</span> Opened. Prints the eight lines, credited '_Baldwinsville, N.Y._', followed by the parenthetical about Sunday's child. Wording copied from the Project Gutenberg text.</li>
+</ul>
+<p>The wording of this variant is verified against an opened source of grade A or B.</p>
+<h3>The Harper's Weekly version (17 September 1887)</h3>
+<p><code>variant =&gt; 'harpers_1887'</code></p>
+<p>A seven-day version in a serial story, with Friday full of woe and the Sabbath child bonnie and happy.</p>
+<table>
+<thead><tr><th scope="col">Day</th><th scope="col">Text</th></tr></thead>
+<tbody>
+<tr><th scope="row">sunday</th><td>But the child that is born on Sabbath-day<br>Is bonnie and happy, and wise and gay.</td></tr>
+<tr><th scope="row">monday</th><td>Monday's child is fair of face.</td></tr>
+<tr><th scope="row">tuesday</th><td>Tuesday's child is full of grace.</td></tr>
+<tr><th scope="row">wednesday</th><td>Wednesday's child is loving and giving.</td></tr>
+<tr><th scope="row">thursday</th><td>Thursday's child works hard for a living.</td></tr>
+<tr><th scope="row">friday</th><td>Friday's child is full of woe.</td></tr>
+<tr><th scope="row">saturday</th><td>Saturday's child has far to go.</td></tr>
+</tbody>
+</table>
+<p>Printed in Chapter XXIV ('Tom Barley Commences a New Life') of B. L. Farjeon's serial 'Miser Farebrother', where the character 'Melia Jane recites it. It gives all seven days, not only Friday and Sunday. The two Internet Archive scans of the issue both read 'Sabhath-day' in the Sunday line, an OCR misreading of 'Sabbath-day'; the row here uses 'Sabbath-day'. The weekday lines match the Massachusetts version (no. 1 in Bergen, 1896); the Sunday line differs. The same chapter prints a nail-cutting rhyme.</p>
+<ul class="sources">
+<li><a href="https://archive.org/details/sim_harpers-weekly_harpers-weekly_1887-09-17_31_1604_0">Harper's Weekly, vol. 31, no. 1604 (New York, 17 September 1887), B. L. Farjeon, 'Miser Farebrother', chapter XXIV</a><br><span class="grade">Grade A.</span> Opened. Read in the Internet Archive OCR text of the issue (three scans, two read in full for this passage). Gives the eight lines.</li>
+<li><a href="https://en.wikipedia.org/wiki/Monday%27s_Child">https://en.wikipedia.org/wiki/Monday%27s_Child</a><br><span class="grade">Grade B.</span> Opened. Mentions this issue but describes the changes only in part (Friday and Sunday, and the exchange of Thursday and Saturday); it does not quote the seven lines.</li>
+</ul>
+<p>The wording of this variant is verified against an opened source of grade A or B.</p>
+<h3>The Massachusetts version (Bergen, 1896)</h3>
+<p><code>variant =&gt; 'massachusetts'</code></p>
+<p>The Sabbath child first, then Monday to Saturday, with Friday the child of woe.</p>
+<table>
+<thead><tr><th scope="col">Day</th><th scope="col">Text</th></tr></thead>
+<tbody>
+<tr><th scope="row">sunday</th><td>The bairn that is born on fair Sunday<br>Is bonny and loving, and blithe and gay.</td></tr>
+<tr><th scope="row">monday</th><td>Monday's bairn is fair in the face,</td></tr>
+<tr><th scope="row">tuesday</th><td>Tuesday's bairn is full of grace,</td></tr>
+<tr><th scope="row">wednesday</th><td>Wednesday's bairn is loving and giving,</td></tr>
+<tr><th scope="row">thursday</th><td>Thursday's bairn works hard for a living,</td></tr>
+<tr><th scope="row">friday</th><td>Friday's bairn is a child of woe,</td></tr>
+<tr><th scope="row">saturday</th><td>Saturday's bairn has far to go.</td></tr>
+</tbody>
+</table>
+<p>Bergen prints this as no. 1 of Current Superstitions, credited to Massachusetts, with 'bairn' where most versions say 'child'. It opens with Sunday. Wednesday, Thursday, Friday and Saturday are placed as in the 1887 Harper's Weekly version (variant harpers_1887), and differ from the main rhyme, where Wednesday is full of woe, Thursday has far to go, Friday is loving and giving and Saturday works hard for a living.</p>
+<ul class="sources">
+<li><a href="https://www.gutenberg.org/cache/epub/18992/pg18992.txt">Fanny D. Bergen, Current Superstitions (Boston and New York: Houghton, Mifflin, for the American Folk-Lore Society, 1896), no. 1</a><br><span class="grade">Grade A.</span> Opened. Prints the seven lines, credited '_Massachusetts._'. Wording copied from the Project Gutenberg text.</li>
+</ul>
+<p>The wording of this variant is verified against an opened source of grade A or B.</p>
+<h3>The Sunday-first version from the West of England (Northall, 1892)</h3>
+<p><code>variant =&gt; 'northall_1892'</code></p>
+<p>A different rhyme that starts the week on Sunday, with Tuesday solemn and sad and Thursday inclined to thieving.</p>
+<table>
+<thead><tr><th scope="col">Day</th><th scope="col">Text</th></tr></thead>
+<tbody>
+<tr><th scope="row">sunday</th><td>Sunday's child is full of grace,</td></tr>
+<tr><th scope="row">monday</th><td>Monday's child is full in the face,</td></tr>
+<tr><th scope="row">tuesday</th><td>Tuesday's child is solemn and sad,</td></tr>
+<tr><th scope="row">wednesday</th><td>Wednesday's child is merry and glad,</td></tr>
+<tr><th scope="row">thursday</th><td>Thursday's child is inclined to thieving,</td></tr>
+<tr><th scope="row">friday</th><td>Friday's child is free in giving,</td></tr>
+<tr><th scope="row">saturday</th><td>And Saturday's child works hard for his living.</td></tr>
+</tbody>
+</table>
+<p>G. F. Northall, English Folk-Rhymes (1892), pp. 161-162, introduces this with 'In the West of England there is a very different version' and ends the verse with the reference 'BH. 430'. The 'And' at the start of the Saturday line is Northall's. Northall prints the usual rhyme on p. 161 as the North of England and Stockton version, and quotes Bray (1836) for the Christmas Day ending; he also prints a 'Born on Monday' version.</p>
+<ul class="sources">
+<li><a href="https://archive.org/details/cu31924029890369">G. F. Northall, English Folk-Rhymes: a collection of traditional verses relating to places and persons, customs, superstitions, etc. (London: Kegan Paul, Trench, Trubner, 1892), pp. 161-162</a><br><span class="grade">Grade A.</span> Opened. Read in the Internet Archive text of the Cornell University copy (OCR). The seven lines are on pp. 161-162. OCR spacing was normalised; punctuation and words are as the OCR gives them, and the Wikipedia page quotes the same lines.</li>
+<li><a href="https://en.wikipedia.org/wiki/Monday%27s_Child">https://en.wikipedia.org/wiki/Monday%27s_Child</a><br><span class="grade">Grade B.</span> Opened. Quotes the same seven lines and cites Northall pp. 161-2.</li>
+</ul>
+<p>The wording of this variant is verified against an opened source of grade A or B.</p>
+<h2>Examples</h2>
+<p>2026-12-27:</p>
+<pre><code>print lore( 27, 12, 2026, 'birthday' ), &quot;\n&quot;;  # The child that is born on the Sabbath day is great, and good, and fair, and gay.</code></pre>
+<pre><code>$ dayofweek --lore birthday 2026-12-27
+The child that is born on the Sabbath day is great, and good, and fair, and gay.</code></pre>
+<p>2026-12-28:</p>
+<pre><code>print lore( 28, 12, 2026, 'birthday' ), &quot;\n&quot;;  # Monday's child is fair of face.</code></pre>
+<pre><code>$ dayofweek --lore birthday 2026-12-28
+Monday's child is fair of face.</code></pre>
+<p>2026-12-29:</p>
+<pre><code>print lore( 29, 12, 2026, 'birthday' ), &quot;\n&quot;;  # Tuesday's child is full of grace.</code></pre>
+<pre><code>$ dayofweek --lore birthday 2026-12-29
+Tuesday's child is full of grace.</code></pre>
+<p>2026-12-30:</p>
+<pre><code>print lore( 30, 12, 2026, 'birthday' ), &quot;\n&quot;;  # Wednesday's child is full of woe.</code></pre>
+<pre><code>$ dayofweek --lore birthday 2026-12-30
+Wednesday's child is full of woe.</code></pre>
+<p>2026-12-31:</p>
+<pre><code>print lore( 31, 12, 2026, 'birthday' ), &quot;\n&quot;;  # Thursday's child has far to go.</code></pre>
+<pre><code>$ dayofweek --lore birthday 2026-12-31
+Thursday's child has far to go.</code></pre>
+<p>2027-01-01:</p>
+<pre><code>print lore( 1, 1, 2027, 'birthday' ), &quot;\n&quot;;  # Friday's child is loving and giving.</code></pre>
+<pre><code>$ dayofweek --lore birthday 2027-01-01
+Friday's child is loving and giving.</code></pre>
+<p>2027-01-02:</p>
+<pre><code>print lore( 2, 1, 2027, 'birthday' ), &quot;\n&quot;;  # Saturday's child works hard for his living.</code></pre>
+<pre><code>$ dayofweek --lore birthday 2027-01-02
+Saturday's child works hard for his living.</code></pre>
+<p>2026-12-18, variant massachusetts:</p>
+<pre><code>print lore( 18, 12, 2026, 'birthday', variant =&gt; 'massachusetts' ), &quot;\n&quot;;  # Friday's bairn is a child of woe,</code></pre>
+<pre><code>$ dayofweek --lore birthday --variant massachusetts 2026-12-18
+Friday's bairn is a child of woe,</code></pre>
+<p>2026-12-20, variant massachusetts:</p>
+<pre><code>print lore( 20, 12, 2026, 'birthday', variant =&gt; 'massachusetts' ), &quot;\n&quot;;  # The bairn that is born on fair Sunday Is bonny and loving, and blithe and gay.</code></pre>
+<pre><code>$ dayofweek --lore birthday --variant massachusetts 2026-12-20
+The bairn that is born on fair Sunday Is bonny and loving, and blithe and gay.</code></pre>
+<p>2026-12-23, variant baldwinsville_ny:</p>
+<pre><code>print lore( 23, 12, 2026, 'birthday', variant =&gt; 'baldwinsville_ny' ), &quot;\n&quot;;  # Wednesday's child is sour and sad,</code></pre>
+<pre><code>$ dayofweek --lore birthday --variant baldwinsville_ny 2026-12-23
+Wednesday's child is sour and sad,</code></pre>
+<p>2026-12-24, variant baldwinsville_ny:</p>
+<pre><code>print lore( 24, 12, 2026, 'birthday', variant =&gt; 'baldwinsville_ny' ), &quot;\n&quot;;  # Thursday's child is merry and glad,</code></pre>
+<pre><code>$ dayofweek --lore birthday --variant baldwinsville_ny 2026-12-24
+Thursday's child is merry and glad,</code></pre>
+<p>2026-12-20, variant northall_1892:</p>
+<pre><code>print lore( 20, 12, 2026, 'birthday', variant =&gt; 'northall_1892' ), &quot;\n&quot;;  # Sunday's child is full of grace,</code></pre>
+<pre><code>$ dayofweek --lore birthday --variant northall_1892 2026-12-20
+Sunday's child is full of grace,</code></pre>
+<p>2026-12-22, variant northall_1892:</p>
+<pre><code>print lore( 22, 12, 2026, 'birthday', variant =&gt; 'northall_1892' ), &quot;\n&quot;;  # Tuesday's child is solemn and sad,</code></pre>
+<pre><code>$ dayofweek --lore birthday --variant northall_1892 2026-12-22
+Tuesday's child is solemn and sad,</code></pre>
+<p>2026-12-18, variant harpers_1887:</p>
+<pre><code>print lore( 18, 12, 2026, 'birthday', variant =&gt; 'harpers_1887' ), &quot;\n&quot;;  # Friday's child is full of woe.</code></pre>
+<pre><code>$ dayofweek --lore birthday --variant harpers_1887 2026-12-18
+Friday's child is full of woe.</code></pre>
+<p>2026-12-20, variant harpers_1887:</p>
+<pre><code>print lore( 20, 12, 2026, 'birthday', variant =&gt; 'harpers_1887' ), &quot;\n&quot;;  # But the child that is born on Sabbath-day Is bonnie and happy, and wise and gay.</code></pre>
+<pre><code>$ dayofweek --lore birthday --variant harpers_1887 2026-12-20
+But the child that is born on Sabbath-day Is bonnie and happy, and wise and gay.</code></pre>
+<h2>Sources</h2>
+<p>The wording is not verified against an opened source of grade A or B.</p>
+<p>Every source found is listed, reliable or not. Grade A is a scholarly or period source that was read. Grade B is a secondary source that names its own sources. Grade C is a popular site, a pointer and not proof.</p>
+<ul class="sources">
+<li><a href="https://en.wikipedia.org/wiki/Monday%27s_Child">https://en.wikipedia.org/wiki/Monday%27s_Child</a><br><span class="grade">Grade B.</span> Opened. Gives a modern text, names Bray (1836) as first record, Halliwell (1849) with the Christmas Day ending, Northall (1892), Notes and Queries (1877), Nashe (1570s) and Roud 19526. Its modern text ends 'Saturday's child works hard for a living' and 'Is bonny and blithe, good and gay', not the shipped wording. Cites its own sources; read as wikitext.</li>
+<li>Bonnie Blackburn and Leofranc Holford-Strevens, The Oxford Companion to the Year (Oxford University Press, 1999)<br><span class="grade">Grade B.</span> Not opened. Cited by Date::DayOfWeek 1.x for the shipped wording; not rechecked, so it is the only known basis for the Sunday line 'great, and good, and fair, and gay'.</li>
+<li><a href="https://archive.org/details/b33282419_0002">Anna Eliza Bray, Traditions, Legends, Superstitions, and Sketches of Devonshire, vol. 2 (London: John Murray, 1836), pp. 287-288</a><br><span class="grade">Grade A.</span> Opened. Earliest print found. Monday to Saturday as in the modern rhyme except Saturday 'works hard for its living'; ends with a Christmas Day child, no Sabbath line. Read in the Internet Archive OCR text.</li>
+<li><a href="https://archive.org/details/popularrhymesan00philgoog">James Orchard Halliwell, Popular Rhymes and Nursery Tales (London, 1849), p. 227-228</a><br><span class="grade">Grade A.</span> Opened. Under 'Days of Birth', p. 228: Monday to Friday as the shipped wording, 'Saturdav's child works hard for its living' (OCR spelling), then a child born on Christmas day. No Sunday line. Read in the Internet Archive OCR text; OCR errors in places.</li>
+<li><a href="https://www.gutenberg.org/cache/epub/18992/pg18992.txt">https://www.gutenberg.org/cache/epub/18992/pg18992.txt</a><br><span class="grade">Grade A.</span> Opened. Chapter 1, items 1 (Massachusetts, 'bairn', Sunday first) and 2 (Baldwinsville, N.Y., 'child', Sabbath last, with the note 'Some put it, Sunday's child shall never know want'). Friday 'loving and giving' in both; Saturday 'must work for a living' or 'has far to go'.</li>
+<li><a href="https://archive.org/details/nurseryrhymebook0000leon">Andrew Lang (ed.), The Nursery Rhyme Book (London, 1897)</a><br><span class="grade">Grade A.</span> Opened. Prints 'Monday's bairn is fair of face' to 'Saturday's bairn works hard for its living; But the bairn that is born on the Sabbath day Is bonny and blithe and good and gay.' Read in the Internet Archive OCR text.</li>
+<li>Iona and Peter Opie, The Oxford Dictionary of Nursery Rhymes (Oxford University Press, 1951; 2nd ed. 1997), pp. 364-365<br><span class="grade">Grade B.</span> Not opened. Cited by Wikipedia for the modern text; not opened.</li>
+<li>G. F. Northall, English Folk-rhymes (London, 1892), pp. 161-162<br><span class="grade">Grade B.</span> Not opened. Cited by Wikipedia for a Sunday-first version ('Sunday's child is full of grace') and for 'The child of Sunday and Christmas Day'; not opened.</li>
+<li>Notes and Queries, 2 June 1877, p. 424<br><span class="grade">Grade B.</span> Not opened. Cited by Wikipedia for a 'Born on Monday, fair in the face' form ending 'Born on Sunday, you will never know want'; not opened.</li>
+<li class="weak"><a href="https://www.mamalisa.com/?l=M&amp;p=1354&amp;t=hes">https://www.mamalisa.com/?l=M&amp;p=1354&amp;t=hes</a><br><span class="grade">Grade C.</span> Opened. Reprints the modern text ('works hard for a living', 'Is bonny and blithe and good and gay') and The Little Mother Goose (1912) 'bairn' version. Pointer only.</li>
+<li class="weak"><a href="https://nurseryrhymescollections.com/songs/mondays-child-is-fair-of-face/">https://nurseryrhymescollections.com/songs/mondays-child-is-fair-of-face/</a><br><span class="grade">Grade C.</span> Not opened. Search snippet only. Says the rhyme first appeared in print in 1838 in Bray; Bray's book is 1836, so the date is a mistake or refers to another edition.</li>
+<li class="weak"><a href="https://allnurseryrhymes.com/mondays-child/">https://allnurseryrhymes.com/mondays-child/</a><br><span class="grade">Grade C.</span> Not opened. Search snippet only. Says Halliwell's version replaces Sunday with Christmas Day; consistent with Halliwell as read.</li>
+<li><a href="https://archive.org/details/cu31924029890369">G. F. Northall, English Folk-Rhymes (London: Kegan Paul, Trench, Trubner, 1892), pp. 161-162</a><br><span class="grade">Grade A.</span> Opened. Supports northall_1892. Also prints the usual rhyme with the Sabbath ending, a 'Born on Monday' version, and 'The child of Sunday and Christmas Day, Is good and fair, and wise and gay.'</li>
+<li><a href="https://archive.org/details/sim_harpers-weekly_harpers-weekly_1887-09-17_31_1604_0">Harper's Weekly, 17 September 1887, B. L. Farjeon, 'Miser Farebrother', chapter XXIV</a><br><span class="grade">Grade A.</span> Opened. Supports harpers_1887.</li>
+</ul>
+<h2>Links</h2>
+<ul>
+<li><a href="https://metacpan.org/pod/Date::DayOfWeek::Lore::Birthday">Date::DayOfWeek::Lore::Birthday on MetaCPAN</a></li>
+<li><a href="https://github.com/rbowen/date-dayofweek/blob/main/lib/Date/DayOfWeek/Lore/birthday.json">The data file on GitHub</a></li>
+<li><a href="https://github.com/rbowen/date-dayofweek/issues?q=Monday%27s%20child%3A%20the%20birth-day%20rhyme">Tickets about it</a></li>
+<li><a href="../index.html">All the traditions</a></li>
+</ul>
+</main>
+<footer>
+<p>Built from the data files in Date::DayOfWeek 2.032. Licensed under the Apache License, Version 2.0.</p>
+</footer>
+</body>
+</html>

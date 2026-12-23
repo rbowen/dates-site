@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday is unlucky: Date::DayOfWeek</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+<nav>
+<a href="../index.html">Traditions</a>
+<a href="../engine.html">The engine</a>
+<a href="../sources.html">Sources</a>
+<a href="https://metacpan.org/pod/Date::DayOfWeek">On MetaCPAN</a>
+<a href="https://github.com/rbowen/date-dayofweek">On GitHub</a>
+</nav>
+</header>
+<main>
+<h1>Friday is unlucky</h1>
+<p class="summary">Friday is an unlucky day for travel, new work, sailing, nail-cutting and moving house.</p>
+<dl class="facts">
+<dt>Region</dt><dd>United States, New Brunswick, Newfoundland</dd>
+<dt>Era</dt><dd>recorded in 1896; older in origin (see notes)</dd>
+<dt>Cycle</dt><dd>weekday</dd>
+<dt>Wording</dt><dd>Verified</dd>
+</dl>
+<p>Bergen's Current Superstitions (1896) prints six entries on Friday under the heading &quot;Days&quot;, numbered 612 to 617. They say that it is unlucky to travel on Friday (New York and Pennsylvania), that a piece of work should never be begun on Friday (general in the United States), that seafaring men will not sail on Friday (somewhat general in the United States), that work begun on Friday will be a very short or a very long job (St. John, N.B.), that it is bad luck to cut the finger-nails on Friday (Pigeon Cove, Mass.), and that in Newfoundland Friday is a very unlucky day, so that housekeepers will prefer paying a quarter's rent extra to going into a house on it.</p>
+<p>The data file gives one Friday row made of these six lines, and no other day has a row. Each Bergen entry names its own place, and each is a single sentence or two about Friday only, so no place has a complete row of its own; the places are listed in the notes rather than as variants.</p>
+<p>The Wikipedia article on Friday the 13th says that Friday has been considered an unlucky day for journeys and new projects at least since the 14th century, as witnessed by Chaucer's Canterbury Tales, and cites Opie and Tatem's A Dictionary of Superstitions for this. The same article says the pairing of Friday with the 13th is not documented before the 19th century.</p>
+<p>Bergen's entries by number and place: 612 New York and Pennsylvania (travel); 613 general in the United States (never begin work); 614 somewhat general in the United States (seafaring men will not sail); 615 St. John, N.B. (work begun is very short or very long); 616 Pigeon Cove, Mass. (cutting finger-nails); 617 Newfoundland (rent). Entry 617 goes on to say it is most unlucky to be married on Friday and that Wednesday is the day considered most favorable for marriage; that part is left out of the row because it belongs to marriage-day lore, and the row ends at &quot;that day.&quot; Entry 617 is also the only one with the &quot;very unlucky day&quot; wording for the whole day. No variant is declared: each place has only one of the entries, so none has a complete Friday row of its own. There is no Friday-the-13th rule here; Bergen's entries are about Friday only. The Bergen entry for nails is also close to the Friday line of the nails rhyme (&quot;Cut your nails on a Friday, cut them for woe&quot;). The Opie and Tatem entry was not opened, so the age claim rests on Wikipedia. Entry 945 in the same book (see sundays_sail) says Sunday's sail never fails, which contradicts the Friday sailing taboo.</p>
+<h2>The text</h2>
+<pre>It is unlucky to travel on Friday.
+Never begin a piece of work on Friday; it is bad luck.
+Seafaring men will not sail on Friday.
+If you begin a piece of work on Friday, it will be a very short or a very long job.
+It is bad luck to cut your finger-nails on Friday.
+As with the superstitious generally, Friday is a very unlucky day. Housekeepers will prefer paying a quarter's rent extra to going into a house on that day.</pre>
+<h2>Days</h2>
+<table>
+<thead><tr><th scope="col">Day</th><th scope="col">Text</th></tr></thead>
+<tbody>
+<tr><th scope="row">friday</th><td>It is unlucky to travel on Friday.<br>Never begin a piece of work on Friday; it is bad luck.<br>Seafaring men will not sail on Friday.<br>If you begin a piece of work on Friday, it will be a very short or a very long job.<br>It is bad luck to cut your finger-nails on Friday.<br>As with the superstitious generally, Friday is a very unlucky day. Housekeepers will prefer paying a quarter's rent extra to going into a house on that day.</td></tr>
+</tbody>
+</table>
+<h2>Examples</h2>
+<p>2026-12-18:</p>
+<pre><code>print lore( 18, 12, 2026, 'unlucky' ), &quot;\n&quot;;  # It is unlucky to travel on Friday. Never begin a piece of work on Friday; it is bad luck. Seafaring men will not sail on Friday. If you begin a piece of work on Friday, it will be a very short or a very long job. It is bad luck to cut your finger-nails on Friday. As with the superstitious generally, Friday is a very unlucky day. Housekeepers will prefer paying a quarter's rent extra to going into a house on that day.</code></pre>
+<pre><code>$ dayofweek --lore unlucky 2026-12-18
+It is unlucky to travel on Friday. Never begin a piece of work on Friday; it is bad luck. Seafaring men will not sail on Friday. If you begin a piece of work on Friday, it will be a very short or a very long job. It is bad luck to cut your finger-nails on Friday. As with the superstitious generally, Friday is a very unlucky day. Housekeepers will prefer paying a quarter's rent extra to going into a house on that day.</code></pre>
+<p>2026-12-25:</p>
+<pre><code>print lore( 25, 12, 2026, 'unlucky' ), &quot;\n&quot;;  # It is unlucky to travel on Friday. Never begin a piece of work on Friday; it is bad luck. Seafaring men will not sail on Friday. If you begin a piece of work on Friday, it will be a very short or a very long job. It is bad luck to cut your finger-nails on Friday. As with the superstitious generally, Friday is a very unlucky day. Housekeepers will prefer paying a quarter's rent extra to going into a house on that day.</code></pre>
+<pre><code>$ dayofweek --lore unlucky 2026-12-25
+It is unlucky to travel on Friday. Never begin a piece of work on Friday; it is bad luck. Seafaring men will not sail on Friday. If you begin a piece of work on Friday, it will be a very short or a very long job. It is bad luck to cut your finger-nails on Friday. As with the superstitious generally, Friday is a very unlucky day. Housekeepers will prefer paying a quarter's rent extra to going into a house on that day.</code></pre>
+<h2>Sources</h2>
+<p>The wording is verified against an opened source of grade A or B.</p>
+<p>Every source found is listed, reliable or not. Grade A is a scholarly or period source that was read. Grade B is a secondary source that names its own sources. Grade C is a popular site, a pointer and not proof.</p>
+<ul class="sources">
+<li><a href="https://www.gutenberg.org/cache/epub/18992/pg18992.txt">Fanny D. Bergen, ed., Current Superstitions: Collected from the Oral Tradition of English Speaking Folk (Boston and New York: Houghton, Mifflin and Company, for the American Folk-Lore Society, 1896), nos. 612-617, under &quot;Days&quot;</a><br><span class="grade">Grade A.</span> Opened. Wording of all six lines; places named in the notes.</li>
+<li><a href="https://en.wikipedia.org/wiki/Friday_the_13th">https://en.wikipedia.org/wiki/Friday_the_13th</a><br><span class="grade">Grade B.</span> Opened. Says Friday has been thought unlucky for journeys and new projects at least since the 14th century, citing Chaucer and Opie and Tatem; says Friday the 13th as a pair is not recorded before the 19th century. Supports the age statement only.</li>
+<li>Iona Opie and Moira Tatem, A Dictionary of Superstitions (Oxford University Press; Oxford Reference, 2003), entry &quot;FRIDAY an unlucky day&quot;<br><span class="grade">Grade A.</span> Not opened. Named as the source for the age claim in the Wikipedia article. Not opened; the wording is not checked.</li>
+</ul>
+<h2>Links</h2>
+<ul>
+<li><a href="https://metacpan.org/pod/Date::DayOfWeek::Lore::Unlucky">Date::DayOfWeek::Lore::Unlucky on MetaCPAN</a></li>
+<li><a href="https://github.com/rbowen/date-dayofweek/blob/main/lib/Date/DayOfWeek/Lore/unlucky.json">The data file on GitHub</a></li>
+<li><a href="https://github.com/rbowen/date-dayofweek/issues?q=Friday%20is%20unlucky">Tickets about it</a></li>
+<li><a href="../index.html">All the traditions</a></li>
+</ul>
+</main>
+<footer>
+<p>Built from the data files in Date::DayOfWeek 2.032. Licensed under the Apache License, Version 2.0.</p>
+</footer>
+</body>
+</html>

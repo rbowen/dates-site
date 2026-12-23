@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Date::DayOfWeek: weekday traditions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav>
+<a href="index.html">Traditions</a>
+<a href="engine.html">The engine</a>
+<a href="sources.html">Sources</a>
+<a href="https://metacpan.org/pod/Date::DayOfWeek">On MetaCPAN</a>
+<a href="https://github.com/rbowen/date-dayofweek">On GitHub</a>
+</nav>
+</header>
+<main>
+<h1>Date::DayOfWeek: weekday traditions</h1>
+<p class="summary">What the weekday of a date has been said to mean, in rhymes, proverbs and sayings, with every source and how much to trust it.</p>
+<p>Date::DayOfWeek gives the weekday of any date by John Conway's Doomsday rule, and looks up what a tradition says about that day.</p>
+<pre><code>cpanm Date::DayOfWeek</code></pre>
+<pre><code>use Date::DayOfWeek qw( lore );
+print lore( 18, 12, 2026, &#39;birthday&#39; ), &quot;\n&quot;;   # Friday&#39;s child is loving and giving.</code></pre>
+<p>The tradition pages are made from the same data files the module reads, so they cannot disagree with it. See <a href="engine.html">the engine</a> for how, and <a href="sources.html">the sources</a> for where the wording comes from.</p>
+<h2>All the traditions</h2>
+<table>
+<thead><tr><th scope="col">Tradition</th><th scope="col">Region</th><th scope="col">Era</th><th scope="col">Cycle</th><th scope="col">Wording</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="traditions/baby.html">Baby's first sunlight on Sunday</a></th><td>United States (no place given)</td><td>recorded in 1896</td><td>weekday</td><td>Verified</td></tr>
+<tr><th scope="row"><a href="traditions/birthday.html">Monday's child: the birth-day rhyme</a></th><td>England, and English-speaking countries</td><td></td><td>weekday</td><td>Not verified</td></tr>
+<tr><th scope="row"><a href="traditions/company.html">Company on Sunday or Monday</a></th><td>New England; general in the United States</td><td>recorded in 1896</td><td>weekday</td><td>Verified</td></tr>
+<tr><th scope="row"><a href="traditions/nails.html">Cutting your nails: what each weekday brings</a></th><td>England</td><td></td><td>weekday</td><td>Not verified</td></tr>
+<tr><th scope="row"><a href="traditions/nine_sundays.html">Nine Sundays of nail-cutting</a></th><td>Alabama</td><td>recorded in 1896</td><td>weekday</td><td>Verified</td></tr>
+<tr><th scope="row"><a href="traditions/old_shoes.html">Old shoes buried on Monday</a></th><td>Chestertown, Maryland</td><td>recorded in 1896</td><td>weekday</td><td>Not verified</td></tr>
+<tr><th scope="row"><a href="traditions/rit_vendredi.html">Tel qui rit vendredi, dimanche pleurera</a></th><td>France</td><td>in print in Racine's Les Plaideurs (1668); the idea is older</td><td>weekday</td><td>Verified</td></tr>
+<tr><th scope="row"><a href="traditions/sneeze.html">Sneezing: what each weekday foretells</a></th><td>England</td><td></td><td>weekday</td><td>Not verified</td></tr>
+<tr><th scope="row"><a href="traditions/solomon_grundy.html">Solomon Grundy</a></th><td>England</td><td>in print by 1842 (Halliwell); this wording from 1901</td><td>weekday</td><td>Verified</td></tr>
+<tr><th scope="row"><a href="traditions/sundays_sail.html">Sunday's sail</a></th><td>Newfoundland (Topsail Bay)</td><td>recorded in 1896</td><td>weekday</td><td>Verified</td></tr>
+<tr><th scope="row"><a href="traditions/unlucky.html">Friday is unlucky</a></th><td>United States, New Brunswick, Newfoundland</td><td>recorded in 1896; older in origin (see notes)</td><td>weekday</td><td>Verified</td></tr>
+</tbody>
+</table>
+<h2>By region</h2>
+<h3>Alabama</h3>
+<ul>
+<li><a href="traditions/nine_sundays.html">Nine Sundays of nail-cutting</a></li>
+</ul>
+<h3>Chestertown, Maryland</h3>
+<ul>
+<li><a href="traditions/old_shoes.html">Old shoes buried on Monday</a></li>
+</ul>
+<h3>England</h3>
+<ul>
+<li><a href="traditions/nails.html">Cutting your nails: what each weekday brings</a></li>
+<li><a href="traditions/sneeze.html">Sneezing: what each weekday foretells</a></li>
+<li><a href="traditions/solomon_grundy.html">Solomon Grundy</a></li>
+</ul>
+<h3>England, and English-speaking countries</h3>
+<ul>
+<li><a href="traditions/birthday.html">Monday's child: the birth-day rhyme</a></li>
+</ul>
+<h3>France</h3>
+<ul>
+<li><a href="traditions/rit_vendredi.html">Tel qui rit vendredi, dimanche pleurera</a></li>
+</ul>
+<h3>New England; general in the United States</h3>
+<ul>
+<li><a href="traditions/company.html">Company on Sunday or Monday</a></li>
+</ul>
+<h3>Newfoundland (Topsail Bay)</h3>
+<ul>
+<li><a href="traditions/sundays_sail.html">Sunday's sail</a></li>
+</ul>
+<h3>United States (no place given)</h3>
+<ul>
+<li><a href="traditions/baby.html">Baby's first sunlight on Sunday</a></li>
+</ul>
+<h3>United States, New Brunswick, Newfoundland</h3>
+<ul>
+<li><a href="traditions/unlucky.html">Friday is unlucky</a></li>
+</ul>
+<h2>By cycle</h2>
+<h3>weekday</h3>
+<ul>
+<li><a href="traditions/baby.html">Baby's first sunlight on Sunday</a></li>
+<li><a href="traditions/birthday.html">Monday's child: the birth-day rhyme</a></li>
+<li><a href="traditions/company.html">Company on Sunday or Monday</a></li>
+<li><a href="traditions/nails.html">Cutting your nails: what each weekday brings</a></li>
+<li><a href="traditions/nine_sundays.html">Nine Sundays of nail-cutting</a></li>
+<li><a href="traditions/old_shoes.html">Old shoes buried on Monday</a></li>
+<li><a href="traditions/rit_vendredi.html">Tel qui rit vendredi, dimanche pleurera</a></li>
+<li><a href="traditions/sneeze.html">Sneezing: what each weekday foretells</a></li>
+<li><a href="traditions/solomon_grundy.html">Solomon Grundy</a></li>
+<li><a href="traditions/sundays_sail.html">Sunday's sail</a></li>
+<li><a href="traditions/unlucky.html">Friday is unlucky</a></li>
+</ul>
+</main>
+<footer>
+<p>Built from the data files in Date::DayOfWeek 2.032. Licensed under the Apache License, Version 2.0.</p>
+</footer>
+</body>
+</html>

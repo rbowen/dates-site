@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baby's first sunlight on Sunday: Date::DayOfWeek</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+<nav>
+<a href="../index.html">Traditions</a>
+<a href="../engine.html">The engine</a>
+<a href="../sources.html">Sources</a>
+<a href="https://metacpan.org/pod/Date::DayOfWeek">On MetaCPAN</a>
+<a href="https://github.com/rbowen/date-dayofweek">On GitHub</a>
+</nav>
+</header>
+<main>
+<h1>Baby's first sunlight on Sunday</h1>
+<p class="summary">A newborn should be taken first into the sunlight on a Sunday, and Thursday has one lucky hour just before sunrise for birth.</p>
+<dl class="facts">
+<dt>Region</dt><dd>United States (no place given)</dd>
+<dt>Era</dt><dd>recorded in 1896</dd>
+<dt>Cycle</dt><dd>weekday</dd>
+<dt>Wording</dt><dd>Verified</dd>
+</dl>
+<p>Bergen's Current Superstitions (1896) prints two items about a child's birth and first days that name a weekday. No. 17, in the section &quot;Introduction to the World&quot;, says to take the baby first into the sunlight on Sunday, and to put it into short clothes and make all changes on that day. No. 6 says that Thursday has one lucky hour, just before sunrise, for birth, and credits it as a sailor's superstition.</p>
+<p>Neither item carries a place label in Bergen. The Sunday row uses the first sentence of no. 17 only; the second sentence, about short clothes, is kept in full_text. The Thursday row is the whole of no. 6. No other source for either item was consulted.</p>
+<p>Bergen no. 6 is labelled &quot;Sailor's superstition&quot; and no. 17 has no label. The full_text prints no. 17 first, then no. 6, each as Bergen prints it (line break in no. 17 kept).</p>
+<h2>The text</h2>
+<pre>17. Take the baby first into the sunlight on Sunday. Put it into short
+clothes and make all changes on that day.
+6. Thursday has one lucky hour, just before sunrise, for birth.</pre>
+<h2>Days</h2>
+<table>
+<thead><tr><th scope="col">Day</th><th scope="col">Text</th></tr></thead>
+<tbody>
+<tr><th scope="row">sunday</th><td>Take the baby first into the sunlight on Sunday.</td></tr>
+<tr><th scope="row">thursday</th><td>Thursday has one lucky hour, just before sunrise, for birth.</td></tr>
+</tbody>
+</table>
+<h2>Examples</h2>
+<p>2026-12-13:</p>
+<pre><code>print lore( 13, 12, 2026, 'baby' ), &quot;\n&quot;;  # Take the baby first into the sunlight on Sunday.</code></pre>
+<pre><code>$ dayofweek --lore baby 2026-12-13
+Take the baby first into the sunlight on Sunday.</code></pre>
+<p>2026-12-17:</p>
+<pre><code>print lore( 17, 12, 2026, 'baby' ), &quot;\n&quot;;  # Thursday has one lucky hour, just before sunrise, for birth.</code></pre>
+<pre><code>$ dayofweek --lore baby 2026-12-17
+Thursday has one lucky hour, just before sunrise, for birth.</code></pre>
+<h2>Sources</h2>
+<p>The wording is verified against an opened source of grade A or B.</p>
+<p>Every source found is listed, reliable or not. Grade A is a scholarly or period source that was read. Grade B is a secondary source that names its own sources. Grade C is a popular site, a pointer and not proof.</p>
+<ul class="sources">
+<li><a href="https://www.gutenberg.org/cache/epub/18992/pg18992.txt">Fanny D. Bergen, ed., Current Superstitions: Collected from the Oral Tradition of English Speaking Folk (Boston and New York: Houghton, Mifflin and Company, for the American Folk-Lore Society, 1896), nos. 6 and 17</a><br><span class="grade">Grade A.</span> Opened. Wording of both rows. No. 17 is under &quot;Introduction to the World&quot;; no. 6 is among the birth items before it.</li>
+</ul>
+<h2>Links</h2>
+<ul>
+<li><a href="https://metacpan.org/pod/Date::DayOfWeek::Lore::Baby">Date::DayOfWeek::Lore::Baby on MetaCPAN</a></li>
+<li><a href="https://github.com/rbowen/date-dayofweek/blob/main/lib/Date/DayOfWeek/Lore/baby.json">The data file on GitHub</a></li>
+<li><a href="https://github.com/rbowen/date-dayofweek/issues?q=Baby%27s%20first%20sunlight%20on%20Sunday">Tickets about it</a></li>
+<li><a href="../index.html">All the traditions</a></li>
+</ul>
+</main>
+<footer>
+<p>Built from the data files in Date::DayOfWeek 2.032. Licensed under the Apache License, Version 2.0.</p>
+</footer>
+</body>
+</html>

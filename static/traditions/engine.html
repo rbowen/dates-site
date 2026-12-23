@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The engine: Date::DayOfWeek</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav>
+<a href="index.html">Traditions</a>
+<a href="engine.html">The engine</a>
+<a href="sources.html">Sources</a>
+<a href="https://metacpan.org/pod/Date::DayOfWeek">On MetaCPAN</a>
+<a href="https://github.com/rbowen/date-dayofweek">On GitHub</a>
+</nav>
+</header>
+<main>
+<h1>The engine</h1>
+<p class="summary">How a tradition becomes an answer.</p>
+<p>A tradition is a JSON data file, not a module. The module finds the files, checks them, and reads them for a date. This site is built from the same files.</p>
+<h2>Looking one up</h2>
+<p><code>lore()</code> gives what a tradition says about a date, as text. <code>lore_row()</code> gives the text and then the row's other fields. Both are in <a href="https://metacpan.org/pod/Date::DayOfWeek::Lore">Date::DayOfWeek::Lore</a>, and <a href="https://metacpan.org/pod/Date::DayOfWeek">Date::DayOfWeek</a> exports them.</p>
+<pre><code>use Date::DayOfWeek qw( lore lore_row );
+print lore( 18, 12, 2026, &#39;birthday&#39; ), &quot;\n&quot;;
+my ( $text, %extra ) = lore_row( 18, 12, 2026, &#39;birthday&#39; );</code></pre>
+<h2>Listing them</h2>
+<p><code>traditions()</code> names every tradition, and can filter on its fields. <code>tradition_info()</code> gives one tradition's title, region, sources and text. <code>lore_values()</code> gives a tradition's rows. <code>cycles()</code> names the cycles a tradition can count in.</p>
+<h2>The date object</h2>
+<p><code>Date::DayOfWeek-&gt;new( 18, 12, 2026 )</code> holds a date. It answers <code>dayofweek</code>, <code>dayname</code>, <code>lore</code>, <code>lore_row</code>, <code>traditions</code> and <code>cycle</code>. See <a href="https://metacpan.org/pod/Date::DayOfWeek">Date::DayOfWeek</a>.</p>
+<h2>Cycles</h2>
+<p>The weekday is the usual cycle. Others, such as a five-day market week, have a length, position names and an anchor date. See <a href="https://metacpan.org/pod/Date::DayOfWeek::Cycle">Date::DayOfWeek::Cycle</a>.</p>
+<h2>The command</h2>
+<pre><code>$ dayofweek --lore birthday 2026-12-18
+Friday&#39;s child is loving and giving.
+$ dayofweek --list</code></pre>
+<h2>Adding a tradition</h2>
+<p>A tradition is one data file and one test. It needs no Perl code. The authoring guide, <a href="https://metacpan.org/pod/Date::DayOfWeek::Lore::Authoring">Date::DayOfWeek::Lore::Authoring</a>, says what goes in the file, how sources are graded, and the order to work in: tests first. Each tradition must have a summary, an about, examples that the tests run, and every source found, graded, with whether it was opened. <a href="https://metacpan.org/pod/Date::DayOfWeek::DataFile">Date::DayOfWeek::DataFile</a> finds the files on <code>@INC</code>.</p>
+</main>
+<footer>
+<p>Built from the data files in Date::DayOfWeek 2.032. Licensed under the Apache License, Version 2.0.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunday's sail: Date::DayOfWeek</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+<nav>
+<a href="../index.html">Traditions</a>
+<a href="../engine.html">The engine</a>
+<a href="../sources.html">Sources</a>
+<a href="https://metacpan.org/pod/Date::DayOfWeek">On MetaCPAN</a>
+<a href="https://github.com/rbowen/date-dayofweek">On GitHub</a>
+</nav>
+</header>
+<main>
+<h1>Sunday's sail</h1>
+<p class="summary">A Newfoundland couplet saying that a sail on Sunday will never fail.</p>
+<dl class="facts">
+<dt>Region</dt><dd>Newfoundland (Topsail Bay)</dd>
+<dt>Era</dt><dd>recorded in 1896</dd>
+<dt>Cycle</dt><dd>weekday</dd>
+<dt>Wording</dt><dd>Verified</dd>
+</dl>
+<p>Bergen's Current Superstitions (1896) prints the couplet &quot;Sunday's sail / Will never fail.&quot; as no. 945, from Topsail Bay, Newfoundland. It appears under the heading &quot;Days and Times&quot; in the weather section of the book, among sayings that link weekdays to weather. Bergen gives no comment on it, and no other source for it was found.</p>
+<p>The couplet mentions Sunday only, so the data file has a Sunday row and no other.</p>
+<p>Bergen no. 945, &quot;Topsail Bay, N.F.&quot; The book prints the couplet with a leading space before the second line; line breaks are kept as two lines. It is in the weather section (Days and Times), so it may be a weather or luck saying about a sail rather than about sailing on a day of rest; Bergen does not say. It conflicts with the Friday sailing taboo in the unlucky tradition (Bergen no. 614: seafaring men will not sail on Friday). One says Friday is the day not to sail and the other calls Sunday's sail certain to succeed. They are kept as separate traditions.</p>
+<h2>The text</h2>
+<pre>Sunday's sail
+Will never fail.</pre>
+<h2>Days</h2>
+<table>
+<thead><tr><th scope="col">Day</th><th scope="col">Text</th></tr></thead>
+<tbody>
+<tr><th scope="row">sunday</th><td>Sunday's sail<br>Will never fail.</td></tr>
+</tbody>
+</table>
+<h2>Examples</h2>
+<p>2026-12-13:</p>
+<pre><code>print lore( 13, 12, 2026, 'sundays_sail' ), &quot;\n&quot;;  # Sunday's sail Will never fail.</code></pre>
+<pre><code>$ dayofweek --lore sundays_sail 2026-12-13
+Sunday's sail Will never fail.</code></pre>
+<h2>Sources</h2>
+<p>The wording is verified against an opened source of grade A or B.</p>
+<p>Every source found is listed, reliable or not. Grade A is a scholarly or period source that was read. Grade B is a secondary source that names its own sources. Grade C is a popular site, a pointer and not proof.</p>
+<ul class="sources">
+<li><a href="https://www.gutenberg.org/cache/epub/18992/pg18992.txt">Fanny D. Bergen, ed., Current Superstitions: Collected from the Oral Tradition of English Speaking Folk (Boston and New York: Houghton, Mifflin and Company, for the American Folk-Lore Society, 1896), no. 945</a><br><span class="grade">Grade A.</span> Opened. Wording of the couplet and place.</li>
+</ul>
+<h2>Links</h2>
+<ul>
+<li><a href="https://metacpan.org/pod/Date::DayOfWeek::Lore::SundaysSail">Date::DayOfWeek::Lore::SundaysSail on MetaCPAN</a></li>
+<li><a href="https://github.com/rbowen/date-dayofweek/blob/main/lib/Date/DayOfWeek/Lore/sundays_sail.json">The data file on GitHub</a></li>
+<li><a href="https://github.com/rbowen/date-dayofweek/issues?q=Sunday%27s%20sail">Tickets about it</a></li>
+<li><a href="../index.html">All the traditions</a></li>
+</ul>
+</main>
+<footer>
+<p>Built from the data files in Date::DayOfWeek 2.032. Licensed under the Apache License, Version 2.0.</p>
+</footer>
+</body>
+</html>
