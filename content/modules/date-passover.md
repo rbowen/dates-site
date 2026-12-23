@@ -143,4 +143,5 @@ passover 2027
 * [DateTime::Calendar::Hebrew](https://metacpan.org/pod/DateTime::Calendar::Hebrew): "Dates in the Hebrew calendar," for the DateTime family.
 * [Date::Hebrew::Simple](https://metacpan.org/pod/Date::Hebrew::Simple): a Hebrew date object.
 * [Date::Easter](/modules/date-easter/): the date of Easter. Also by me.
+* [John Conway and the calendar](/conway/): the Doomsday rule, and who credits him with the Easter and Rosh Hashanah rules.
 * [Date::Passover on MetaCPAN](https://metacpan.org/dist/Date-Passover) and [on GitHub](https://github.com/rbowen/date-passover).

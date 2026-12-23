@@ -182,4 +182,5 @@ Gregorian reckoning, 2026:
 - [DateTime](https://metacpan.org/pod/DateTime): the date and time module `easter_datetime` returns.
 - [Date::Passover](/modules/date-passover/): Easter's calendar relative, since the Easter rule goes back to the Jewish spring festival.
 - [Date::SundayLetter](/modules/date-sundayletter/) and [Date::GoldenNumber](/modules/date-goldennumber/): two other pieces of the old church calendar.
+- [John Conway and the calendar](/conway/): what I could confirm about his calendar work.
 - [Date::Easter on MetaCPAN](https://metacpan.org/pod/Date::Easter) and [on GitHub](https://github.com/rbowen/date-easter).

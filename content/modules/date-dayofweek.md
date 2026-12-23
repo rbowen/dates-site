@@ -34,7 +34,7 @@ Dates are in the proleptic Gregorian calendar. That means the Gregorian leap-yea
 
 ## A little history
 
-The Doomsday rule is an algorithm for finding the weekday of a given date. John Conway devised it in 1973, drawing on Lewis Carroll's earlier perpetual-calendar method. It is simple enough to do mentally. Conway himself could usually give the right answer in under two seconds, and he trained by having his computer quiz him with random dates each time he logged on.
+The Doomsday rule is an algorithm for finding the weekday of a given date. John Conway worked it out around 1972 and first published it in 1973, drawing on Lewis Carroll's earlier perpetual-calendar method. Martin Gardner had challenged him to simplify it. I wrote up what I found in [John Conway and the calendar](/conway/). It is simple enough to do mentally. Conway himself could usually give the right answer in under two seconds, and he trained by having his computer quiz him with random dates each time he logged on.
 
 The idea is that each year has one weekday, its doomsday, on which certain dates always fall:
 
@@ -168,7 +168,7 @@ sneeze: Sneeze on a Sunday, your safety seek: The devil will have you the whole 
 ## Sources
 
 * Wikipedia, [Doomsday rule](https://en.wikipedia.org/wiki/Doomsday_rule). Supports the 1973 date, the Lewis Carroll connection, Conway's speed and practice, the doomsday dates and mnemonics, the century anchor days, and the doomsday of 2026 (Saturday). A good summary that cites the primary sources below. The module's output for 2026 agrees with it.
-* John Horton Conway, "Tomorrow is the Day After Doomsday," *Eureka*, October 1973, pp. 28-32. The original description of the rule, as cited by Wikipedia.
+* John Horton Conway, "Tomorrow is the Day After Doomsday," *Eureka* 36, October 1973, pp. 28-31. The original description of the rule. I read it in a Wayback Machine copy.
 * Lewis Carroll, "To Find the Day of the Week for Any Given Date," *Nature*, March 31, 1887. The earlier method that inspired Conway, as cited by Wikipedia.
 * Wikipedia, ["Monday's Child"](https://en.wikipedia.org/wiki/Monday%27s_Child). Supports the first printed source (Bray, 1836), Thomas Nashe's 1570s recollection, and the variants. A pointer to the printed sources it cites, not proof. The module's own wording has not been checked against it.
 * The Date::DayOfWeek distribution (README, Changes, Date::Doomsday and the data files for the three traditions), version 2.000. Supports what the module does, the three shipped traditions, the roadmap, and the "not verified" status of the rhymes. The module's own documentation, as authoritative as it gets for what the code does.
