@@ -1,9 +1,9 @@
 ---
 title: "John Conway and the calendar"
-description: "What I could confirm about John Conway's work on dates, and what I could not."
+description: "John Conway's Doomsday rule: where it came from, and where it was first published."
 ---
 
-John Conway is best known here for the Doomsday rule, which Date::DayOfWeek uses. This page collects what published sources say about his work on dates, and what they do not say.
+John Conway is best known here for the Doomsday rule, which Date::DayOfWeek uses. This page has the sources for the rule: where it was published, where the idea came from, and how he practiced.
 
 ## The Doomsday rule
 
