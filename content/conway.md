@@ -25,7 +25,7 @@ Martin Gardner knew Lewis Carroll's 1887 method from *Nature*, and told Conway a
 
 ## How he practiced
 
-In 1999, Mark Alpert wrote in [Scientific American](https://www.scientificamerican.com/article/not-just-fun-and-games/) that Conway usually named the weekday of any date you gave him in under two seconds, and that his computer quizzed him with random dates every time he logged in. A former Princeton student recalls that the program was called `gad`, short for "gimme a date", and that it made him answer ten dates before he could use his workstation. No record time is given.
+In 1999, Mark Alpert wrote in [Scientific American](https://www.scientificamerican.com/article/not-just-fun-and-games/) that Conway usually named the weekday of any date you gave him in under two seconds, and that his computer quizzed him with random dates every time he logged in. The program was called GAD, short for "gimme a date". According to the README of Andrew Parr's [open source reimplementation](https://github.com/andrewparr/gad), Siobhan Roberts' biography of Conway says he had it written to test him, that he planned to double his speed every five years, and that he set his computer to give him ten random dates to answer when he logged on. A former Princeton student also recalls that it made him answer ten dates before he could use his workstation.
 
 ## Sources
 
@@ -33,3 +33,5 @@ In 1999, Mark Alpert wrote in [Scientific American](https://www.scientificameric
 * Mark Alpert, ["Not Just Fun and Games"](https://www.scientificamerican.com/article/not-just-fun-and-games/), *Scientific American*, April 1999. The source for his speed and for the quiz program.
 * Chamberlain Fong, ["What Day Is Doomsday?"](https://www.scientificamerican.com/article/calendar-algorithm/), *Scientific American*. The source for Gardner's challenge and Carroll's method.
 * [Wolfram MathWorld, Doomsday Algorithm](https://mathworld.wolfram.com/DoomsdayAlgorithm.html). It cites the *Eureka* article.
+* Siobhan Roberts, *Genius at Play: The Curious Mind of John Horton Conway* (Bloomsbury, 2015). The source for GAD, as described in the README of the reimplementation below.
+* Andrew Parr, [gad](https://github.com/andrewparr/gad), a C++ reimplementation of GAD (MIT license, 2021). Its README summarizes what Roberts says about the program. It asks for the weekday of random dates, and fails the login if an answer is wrong.
