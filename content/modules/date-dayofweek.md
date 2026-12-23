@@ -34,7 +34,7 @@ Dates are in the proleptic Gregorian calendar. That means the Gregorian leap-yea
 
 ## A little history
 
-The Doomsday rule is an algorithm for finding the weekday of a given date. John Conway worked it out around 1972 and first published it in 1973, drawing on Lewis Carroll's earlier perpetual-calendar method. According to [Scientific American](https://www.scientificamerican.com/article/calendar-algorithm/), Martin Gardner told Conway about Carroll's method and challenged him to simplify it. The rule is simple enough to do mentally. A [1999 Scientific American profile](https://www.scientificamerican.com/article/not-just-fun-and-games/) by Mark Alpert says Conway could usually give the right answer in under two seconds, and that his computer quizzed him with random dates each time he logged on. More, with sources, is on [John Conway and the calendar](/conway/).
+The Doomsday rule is an algorithm for finding the weekday of a given date. John Conway worked it out around 1972 and first published it in 1973, drawing on Lewis Carroll's earlier perpetual-calendar method. According to [Scientific American](https://www.scientificamerican.com/article/calendar-algorithm/), Martin Gardner told Conway about Carroll's method and challenged him to simplify it. The rule is simple enough to do mentally. A [1999 Scientific American profile](https://www.scientificamerican.com/article/not-just-fun-and-games/) by Mark Alpert says Conway could usually name the weekday of a date in under two seconds, and that his computer quizzed him with random dates each time he logged on. More, with sources, is on [John Conway and the calendar](/conway/).
 
 The idea is that each year has one weekday, its doomsday, on which certain dates always fall:
 

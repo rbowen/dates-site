@@ -25,7 +25,7 @@ Martin Gardner knew Lewis Carroll's 1887 method from *Nature*, and told Conway a
 
 ## How he practiced
 
-In 1999, Mark Alpert wrote in [Scientific American](https://www.scientificamerican.com/article/not-just-fun-and-games/) that Conway usually answered in under two seconds, and that his computer quizzed him with random dates every time he logged in. A former Princeton student recalls that the program was called `gad`, short for "gimme a date", and that it made him answer ten dates before he could use his workstation. No record time is given.
+In 1999, Mark Alpert wrote in [Scientific American](https://www.scientificamerican.com/article/not-just-fun-and-games/) that Conway usually named the weekday of any date you gave him in under two seconds, and that his computer quizzed him with random dates every time he logged in. A former Princeton student recalls that the program was called `gad`, short for "gimme a date", and that it made him answer ten dates before he could use his workstation. No record time is given.
 
 ## Easter, Passover and Rosh Hashanah
 
