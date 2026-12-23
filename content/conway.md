@@ -27,12 +27,6 @@ Martin Gardner knew Lewis Carroll's 1887 method from *Nature*, and told Conway a
 
 In 1999, Mark Alpert wrote in [Scientific American](https://www.scientificamerican.com/article/not-just-fun-and-games/) that Conway usually named the weekday of any date you gave him in under two seconds, and that his computer quizzed him with random dates every time he logged in. A former Princeton student recalls that the program was called `gad`, short for "gimme a date", and that it made him answer ten dates before he could use his workstation. No record time is given.
 
-## Easter, Passover and Rosh Hashanah
-
-This part is unconfirmed. One University of Texas course page, by William Jefferys, credits Conway with rules for Easter and Rosh Hashanah, and builds Passover from Rosh Hashanah. [The page](https://quasar.as.utexas.edu/BillInfo/ReligiousCalendars.html) uses the golden number: the year mod 19, plus 1. It names no publication, and no second source turned up. The 1973 article has nothing on Easter or the Jewish calendar. The attribution is unverified. The formulas themselves are ordinary calendar arithmetic. [Date::Easter](/modules/date-easter/), [Date::Passover](/modules/date-passover/) and [Date::GoldenNumber](/modules/date-goldennumber/) already cover the same ground.
-
-To settle it, someone needs a print copy of *Winning Ways* volume 2 or *The Book of Numbers*, or an answer from Jefferys.
-
 ## What I could not reach
 
 The text of *Winning Ways* and *The Book of Numbers*, the text of *Genius at Play*, and the MAA interview with Conway. Gardner's columns on Conway (Sprouts, Life, Hackenbush and others) do not mention Doomsday.
@@ -43,4 +37,3 @@ The text of *Winning Ways* and *The Book of Numbers*, the text of *Genius at Pla
 * Mark Alpert, ["Not Just Fun and Games"](https://www.scientificamerican.com/article/not-just-fun-and-games/), *Scientific American*, April 1999. The source for his speed and for the quiz program.
 * Chamberlain Fong, ["What Day Is Doomsday?"](https://www.scientificamerican.com/article/calendar-algorithm/), *Scientific American*. The source for Gardner's challenge and Carroll's method.
 * [Wolfram MathWorld, Doomsday Algorithm](https://mathworld.wolfram.com/DoomsdayAlgorithm.html). It cites the *Eureka* article.
-* William H. Jefferys, [Religious calendars](https://quasar.as.utexas.edu/BillInfo/ReligiousCalendars.html), University of Texas. The only source that turned up that credits Conway with the Easter and Rosh Hashanah rules.
